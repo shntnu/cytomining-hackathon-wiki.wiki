@@ -17,5 +17,5 @@ A rough draft for a typical data analysis workflow for morphological profiling i
 * **Create per-well profiles** 
  * Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature.
  * Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population
-* **Measure similarity between profile**
+* **Measure similarity between profiles**
  * An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used

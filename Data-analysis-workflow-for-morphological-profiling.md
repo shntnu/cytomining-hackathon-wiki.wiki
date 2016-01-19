@@ -12,5 +12,5 @@ A typical data analysis workflow for morphological profiling is outlined below. 
  * Systematic noise such as plate effects need to handled. 
  * First test if such an effect exists, then correct for it using methods such as median polish
 * **Select features**
- * Select features that are most information, based on some appropriate criterion
+ * Select features that are most informative, based on some appropriate criterion
  * For instance, filter features based on their reproducibility across replicates

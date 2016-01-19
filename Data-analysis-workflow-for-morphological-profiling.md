@@ -14,3 +14,6 @@ A typical data analysis workflow for morphological profiling is outlined below. 
 * **Select features**
  * Select features that are most informative, based on some appropriate criterion
  * For instance, filter features based on their reproducibility across replicates
+* **Create per-well profiles** 
+ * Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature.
+ * Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population

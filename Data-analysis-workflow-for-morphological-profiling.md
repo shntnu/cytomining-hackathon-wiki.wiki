@@ -8,3 +8,7 @@ A typical data analysis workflow for morphological profiling is outlined below. 
  * Measurements may contain invalid values – handle them appropriately
  * Input: Single-cell measurements
  * Output: Single-cell measurements (cleaned up)
+* Normalize features
+ * Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)
+ * Input: Single-cell measurements (cleaned up)
+ * Output: Normalized single-cell measurements

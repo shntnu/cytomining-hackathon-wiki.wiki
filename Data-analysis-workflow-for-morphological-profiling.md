@@ -1,4 +1,4 @@
-A typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, attendees will be asked to contribute to this outline, which will then provide a structure for the event.
+A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, attendees will be asked to contribute to this outline, which will then provide a structure for the event.
 
 * **Image analysis and feature extraction**
  * Use image analysis software to extract features from images

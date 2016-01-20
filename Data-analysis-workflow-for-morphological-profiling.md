@@ -1,6 +1,6 @@
 A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, participants will be asked to contribute to this outline, which will then provide a structure for the event.
 
-To bootstrap the process, @shntnu has created a shortlist of examples for some of the steps
+To bootstrap the process, @shntnu has created a shortlist of examples for some of the steps.
 
 ## Image analysis and feature extraction
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
@@ -42,8 +42,16 @@ Examples:
 Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature.
 Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population
 
+Examples:
+* In (Singh 2015), for each of the wells, the median for each feature was computed across the cells in the well.
+* In (Fischer 2015): "To obtain features per experiment (cell population), averages of per-cell features were computed separately for mitotic and non-mitotic cells."
+
 ## Measure similarity between profiles
 An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used
+
+Examples:
+* In (Singh 2015), Spearman correlation was used to measure similarity between profiles
+* In (Fischer 2015), Pearson correlation was used to measure similarity between profiles
 
 ---
 

@@ -1,4 +1,6 @@
-A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, attendees will be asked to contribute to this outline, which will then provide a structure for the event.
+A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, participants will be asked to contribute to this outline, which will then provide a structure for the event.
+
+To bootstrap the process, @shntnu has created a shortlist of examples for some of the steps
 
 ## Image analysis and feature extraction
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
@@ -16,11 +18,14 @@ Examples:
 ## Normalize features
 Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)
 
-Example:
-* In (Singh 2015), for each feature, the median and median absolute deviation were calculated across all untreated cells within a plate; feature values for all the cells in the plate were then normalized by subtracting the median and dividing by the median absolute deviation (MAD) times 1.4826. Features having MAD = 0 in any plate were excluded.
+Examples:
+* In (Singh 2015): "For each feature, the median and median absolute deviation were calculated across all untreated cells within a plate; feature values for all the cells in the plate were then normalized by subtracting the median and dividing by the median absolute deviation (MAD) times 1.4826. Features having MAD = 0 in any plate were excluded."
 
 ## Transform features 
 Transform features so that their distributions are standard - e.g. Gaussian
+
+Examples:
+* In (Fischer 2015): "All feature data were subjected to a variance-stabilising transformation (Huber et al., 2002) that interpolates between the logarithm function for large values and a linear function around 0. The transformation reduced heteroskedasticity and improved the fit of the multiplicative model, which was verified by the concentration of residuals around 0."
 
 ## Correct for systematic effects
 Systematic noise such as plate effects need to handled. 
@@ -28,7 +33,10 @@ First test if such an effect exists, then correct for it using methods such as m
 
 ## Select features
 Select features that are most informative, based on some appropriate criterion
-For instance, filter features based on their reproducibility across replicates
+For instance, filter features based on their reproducibility across replicates.
+
+Examples:
+* In (Fischer 2015): "We then aimed at selecting an informative, non-redundant subset of these features for further analysis by an automated procedure. First, we eliminated those features that were not sufficiently reproducible between replicates (cor <0.6) (Figure 1C). We then started the feature selection with three manually chosen features based on their interpretability and to facilitate comparability with previous work: number of cells, fraction of mitotic cells and cell area (Horn et al., 2011). Subsequently, for each further feature, we fit a linear regression that modelled the feature's values over all experiments as a function of the already selected features. The residuals of this fit were used to measure new information content not yet covered by the already selected features (Figure 1D). Among candidate features, we selected the one with the maximum correlation coefficient of residuals between two replicates. This procedure was iterated, and in each iteration we computed the fraction of features with positive correlation coefficients. The iteration was stopped when this fraction no longer exceeded 0.5 (Figure 1D). This choice of cut-off was motivated by the fact that for a set of uninformative features, the fraction is expected to be 0.5."
 
 ## Create per-well profiles 
 Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature.
@@ -44,3 +52,4 @@ An appropriate similarity metric is crucial to the downstream analysis. Pearson 
 * Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).
 * Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
 * Fischer, B. et al. [A map of directional genetic interactions in a metazoan cell.](http://elifesciences.org/content/4/e05464.full). Elife 4, (2015).
+* Huber, W., von Heydebreck, A., Sültmann, H., Poustka, A. & Vingron, M. [Variance stabilization applied to microarray data calibration and to the quantification of differential expression](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96). Bioinformatics 18, S96–S104 (2002).

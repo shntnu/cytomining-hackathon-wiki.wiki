@@ -1,14 +1,14 @@
 A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, attendees will be asked to contribute to this outline, which will then provide a structure for the event.
 
 ## Image analysis and feature extraction
-Use image analysis software to extract features from images
+Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
 
 Examples:
 * CellProfiler is used to extract features in (Gustafsdottir 2013), (Wawer 2014), and (Singh 2015)
 * EBImage is used to extract features in (Fischer 2015)
  
 ## Data cleaning
-Measurements may contain invalid values – handle them appropriately
+Filter out or impute missing values in the data matrix
 
 ## Normalize features
 Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)

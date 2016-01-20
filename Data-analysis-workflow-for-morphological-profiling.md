@@ -8,10 +8,16 @@ Examples:
 * EBImage is used to extract features in (Fischer 2015)
  
 ## Data cleaning
-Filter out or impute missing values in the data matrix
+Filter out or impute missing values in the data matrix. 
+
+Examples:
+* In (Singh 2015), rows containing a missing value were removed from the data matrix
 
 ## Normalize features
 Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)
+
+Example"
+* In (Singh 2015), for each feature, the median and median absolute deviation were calculated across all untreated cells within a plate; feature values for all the cells in the plate were then normalized by subtracting the median and dividing by the median absolute deviation (MAD) times 1.4826. Features having MAD = 0 in any plate were excluded.
 
 ## Transform features 
 Transform features so that their distributions are standard - e.g. Gaussian
@@ -37,4 +43,4 @@ An appropriate similarity metric is crucial to the downstream analysis. Pearson 
 * Singh, S. et al. [Morphological Profiles of RNAi-Induced Gene Knockdown Are Highly Reproducible but Dominated by Seed Effects.](http://dx.doi.org/10.1371/journal.pone.0131370) PLoS One 10, e0131370 (2015).
 * Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).
 * Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
-* Fischer, B. et al.[A map of directional genetic interactions in a metazoan cell.](http://elifesciences.org/content/4/e05464.full). Elife 4, (2015).
+* Fischer, B. et al. [A map of directional genetic interactions in a metazoan cell.](http://elifesciences.org/content/4/e05464.full). Elife 4, (2015).

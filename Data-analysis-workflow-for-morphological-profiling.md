@@ -1,6 +1,6 @@
 A rough draft for a typical data analysis workflow for morphological profiling is outlined below. Prior to the hackathon, participants will be asked to contribute to this outline, which will then provide a structure for the event.
 
-To bootstrap the process, @shntnu has created a shortlist of examples for some of the steps.
+To bootstrap the process, [@shntnu](https://github.com/shntnu) has created a shortlist of examples for some of the steps.
 
 ## Image analysis and feature extraction
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.

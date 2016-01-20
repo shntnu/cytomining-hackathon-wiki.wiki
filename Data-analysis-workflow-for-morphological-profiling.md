@@ -6,8 +6,8 @@ To bootstrap the process, [@shntnu](https://github.com/shntnu) has created a sho
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
 
 Examples:
-* CellProfiler is used to extract features in (Gustafsdottir 2013), (Wawer 2014), and (Singh 2015)
-* EBImage is used to extract features in (Fischer 2015)
+* In (Gustafsdottir 2013), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
+* In (Fischer 2015), EBImage is used to extract features.
  
 ## Data cleaning
 Filter out or impute missing values in the data matrix. 

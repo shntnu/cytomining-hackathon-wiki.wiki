@@ -8,7 +8,11 @@ Use image analysis software to extract features from images. This results in a d
 Examples:
 * In (Gustafsdottir 2013), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
 * In (Fischer 2015), EBImage is used to extract features.
- 
+
+## Image quality control
+* In Carpenter lab publications, the workflow described in (Bray 2012; PMID: 21956170 and another Bray manuscript in revision) is used to remove images affected by out-of-focus and debris/saturation issues.
+* In Carpenter lab publications, the illumination correction approach described in (Singh 2014) is used to correct intensity values across each field of view to handle uneven illumination. 
+
 ## Data cleaning
 Filter out or impute missing values in the data matrix. 
 

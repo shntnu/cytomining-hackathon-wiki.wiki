@@ -6,7 +6,7 @@ Here is a rough outline of a typical data analysis workflow for morphological pr
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
 
 Examples:
-* In [(Gustafsdottir 2013)](http://dx.doi.org/10.1371/journal.pone.0080999), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
+* In [(Gustafsdottir 2013)](#Gustafsdottir2013), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
 * In (Fischer 2015), EBImage is used to extract features.
 * In Carpenter lab publications, the illumination correction approach described in (Singh 2014) is used to correct intensity values across each field of view to handle uneven illumination. 
 
@@ -65,6 +65,6 @@ Examples:
 ## References
 * Singh, S. et al. [Morphological Profiles of RNAi-Induced Gene Knockdown Are Highly Reproducible but Dominated by Seed Effects.](http://dx.doi.org/10.1371/journal.pone.0131370) PLoS One 10, e0131370 (2015).
 * Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).
-* Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
+* <a name="Gustafsdottir2013"></a> Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
 * Fischer, B. et al. [A map of directional genetic interactions in a metazoan cell.](http://elifesciences.org/content/4/e05464.full). Elife 4, (2015).
 * Huber, W., von Heydebreck, A., Sültmann, H., Poustka, A. & Vingron, M. [Variance stabilization applied to microarray data calibration and to the quantification of differential expression](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96). Bioinformatics 18, S96–S104 (2002).

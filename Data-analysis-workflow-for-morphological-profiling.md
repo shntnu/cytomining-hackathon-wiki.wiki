@@ -7,7 +7,7 @@ Use image analysis software to extract features from images. This results in a d
 
 Examples:
 * In [(Gustafsdottir 2013)](http://dx.doi.org/10.1371/journal.pone.0080999), [(Wawer 2014)](http://dx.doi.org/10.1073/pnas.1410933111), and [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), CellProfiler is used to extract features.
-* In (Fischer 2015), EBImage is used to extract features.
+* In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf), EBImage is used to extract features.
 * In Carpenter lab publications, the illumination correction approach described in (Singh 2014) is used to correct intensity values across each field of view to handle uneven illumination. 
 
 ## Image quality control
@@ -32,7 +32,7 @@ Examples:
 Transform features so that their distributions are standard - e.g. Gaussian
 
 Examples:
-* In (Fischer 2015): "All feature data were subjected to a variance-stabilising transformation (Huber et al., 2002) that interpolates between the logarithm function for large values and a linear function around 0. The transformation reduced heteroskedasticity and improved the fit of the multiplicative model, which was verified by the concentration of residuals around 0."
+* In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf): "All feature data were subjected to a variance-stabilising transformation (Huber et al., 2002) that interpolates between the logarithm function for large values and a linear function around 0. The transformation reduced heteroskedasticity and improved the fit of the multiplicative model, which was verified by the concentration of residuals around 0."
 
 ## Correct for systematic effects
 Systematic noise such as plate effects need to handled. 

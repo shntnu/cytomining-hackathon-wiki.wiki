@@ -6,7 +6,7 @@ Here is a rough outline of a typical data analysis workflow for morphological pr
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
 
 Examples:
-* In (Gustafsdottir 2013), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
+* In [(Gustafsdottir 2013)](http://dx.doi.org/10.1371/journal.pone.0080999), (Wawer 2014), and (Singh 2015), CellProfiler is used to extract features.
 * In (Fischer 2015), EBImage is used to extract features.
 * In Carpenter lab publications, the illumination correction approach described in (Singh 2014) is used to correct intensity values across each field of view to handle uneven illumination. 
 

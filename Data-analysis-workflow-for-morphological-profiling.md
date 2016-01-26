@@ -68,4 +68,4 @@ Examples:
 * Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
 * Fischer, B. et al. [A map of directional genetic interactions in a metazoan cell.](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf). Elife 4, (2015).
 * Huber, W., von Heydebreck, A., Sültmann, H., Poustka, A. & Vingron, M. [Variance stabilization applied to microarray data calibration and to the quantification of differential expression](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96). Bioinformatics 18, S96–S104 (2002).
-* Bray, M-A, Fraser A.N., Hasaka T.P. & Carpenter A.E. [Workflow and metrics for image quality control in large-scale high-content screens](http://dx.doi.org/10.1177/1087057111420292). J. Biomol. Screening 17(2):135-143 (2012).
+* Bray, M-A, Fraser A.N., Hasaka T.P. & Carpenter A.E. [Workflow and metrics for image quality control in large-scale high-content screens](http://dx.doi.org/10.1177/1087057111420292). J. Biomol. Screen. 17(2):135-143 (2012).

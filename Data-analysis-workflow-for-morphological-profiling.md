@@ -14,7 +14,7 @@ Examples:
 Flag/remove images that are affected by technical artifacts or segmentation errors. 
 
 Examples:
-* In Carpenter lab publications, the workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and another Bray manuscript in revision) is used to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
+* In Carpenter lab publications, the workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and [Bray 2016 (in revision)](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Bray_M_MiMB_Using_CP_for_QC_Revision1.pdf) is used to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
 
 ## Data cleaning
 Filter out or impute missing values in the data matrix. 

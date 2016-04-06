@@ -6,3 +6,8 @@ Another thought - wouldn’t it make sense to compute correlation values, then c
 In other words, why shouldn’t we just calculate ‘hits’ in these profiling experiments in the same way that people calculate hits in traditional HTS? Like, Sample X has a z-score of 2.5 which means it’s 2.5 st dev from the mean.
 
 ***
+
+How to match profiles across cpd and genetic pert
+similarity methods – discuss mp-p-value, amongst other items
+
+***

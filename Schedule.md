@@ -69,25 +69,24 @@
 --- 
 
 ## Groups
-(n = 15)
+(n = 16)
 
-- Bakal
-- Borgeson
-- Boutros
-- Carpenter
-- Carragher
-
-- Clemons
-- de Boer
-- Frey
-- Horvath
-- Jaensch
-
-- Nelson
-- Pelkmans
-- Qiu
-- Rees
-- Subramanian
+- Bakal (Inst. Cancer Research London)
+- Borgeson (Recursion)
+- Boutros (German Cancer Research Center)
+- Carpenter (Broad Imaging Platform)
+- Carragher (U Edinburgh)
+- Clemons (Broad Comp. Chem Bio)
+- de Boer (Maastricht U)
+- Frey (U Toronto)
+- Horvath (Hungarian Academy of Sciences)
+- Jaensch (Janssen )
+- Nelson (Google Research)
+- Pelkmans (U Zurich)
+- Qiu (Georgia Tech)
+- Ross (Novartis High Throughput Biology)
+- Rees (Swansea)
+- Subramanian (Broad Connectivity Map)
 
 
 --- 

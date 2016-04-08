@@ -1,6 +1,11 @@
 Welcome participants of the [Cytomining hackathon](http://hack.cytominr.org/)! 
 
-Here is a rough outline of a typical data analysis workflow for morphological profiling. Please contribute! Add new steps and provide examples; this will provide a structure for the event.
+Here is an outline of a typical data analysis workflow for morphological profiling; this will provide a structure for the event.
+
+Please contribute! 
+- For each step, write down how you do it in your own work.
+- Provide references where relevant 
+- Add new steps 
 
 ## Image analysis and feature extraction
 Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.

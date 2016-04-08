@@ -69,7 +69,6 @@
 --- 
 
 ## Groups
-(n = 16)
 
 1. Bakal (Inst. Cancer Research London)
 1. Borgeson (Recursion)

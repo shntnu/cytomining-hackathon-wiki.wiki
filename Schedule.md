@@ -71,26 +71,22 @@
 ## Groups
 (n = 16)
 
-* Bakal (Inst. Cancer Research London)
-* Borgeson (Recursion)
-* Boutros (German Cancer Research Center)
-* Carpenter (Broad Imaging Platform)
-
-* Carragher (U Edinburgh)
-* Clemons (Broad Comp. Chem Bio)
-* de Boer (Maastricht U)
-* Frey (U Toronto)
-
-* Horvath (Hungarian Academy of Sciences)
-* Jaensch (Janssen )
-* Nelson (Google Research)
-* Pelkmans (U Zurich)
-
-
-* Qiu (Georgia Tech)
-* Ross (Novartis High Throughput Biology)
-* Rees (Swansea)
-* Subramanian (Broad Connectivity Map)
+1. Bakal (Inst. Cancer Research London)
+1. Borgeson (Recursion)
+1. Boutros (German Cancer Research Center)
+1. Carpenter (Broad Imaging Platform)
+1. Carragher (U Edinburgh)
+1. Clemons (Broad Comp. Chem Bio)
+1. de Boer (Maastricht U)
+1. Frey (U Toronto)
+1. Horvath (Hungarian Academy of Sciences)
+1. Jaensch (Janssen )
+1. Nelson (Google Research)
+1. Pelkmans (U Zurich)
+1. Qiu (Georgia Tech)
+1. Ross (Novartis High Throughput Biology)
+1. Rees (Swansea)
+1. Subramanian (Broad Connectivity Map)
 
 
 --- 

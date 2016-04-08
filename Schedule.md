@@ -80,6 +80,7 @@
 1. Frey (U Toronto)
 1. Horvath (Hungarian Academy of Sciences)
 1. Jaensch (Janssen )
+1. Jaffe (Broad Proteomics)
 1. Nelson (Google Research)
 1. Pelkmans (U Zurich)
 1. Qiu (Georgia Tech)

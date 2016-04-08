@@ -76,15 +76,18 @@
 - Boutros (German Cancer Research Center)
 - Carpenter (Broad Imaging Platform)
 
+
 - Carragher (U Edinburgh)
 - Clemons (Broad Comp. Chem Bio)
 - de Boer (Maastricht U)
 - Frey (U Toronto)
 
+
 - Horvath (Hungarian Academy of Sciences)
 - Jaensch (Janssen )
 - Nelson (Google Research)
 - Pelkmans (U Zurich)
+
 
 - Qiu (Georgia Tech)
 - Ross (Novartis High Throughput Biology)

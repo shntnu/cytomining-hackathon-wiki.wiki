@@ -1,57 +1,29 @@
 ## Wed May 11, 2016
 
-8:30 - 9:00 Registration
-
-9:00 - 9:15 Welcoming remarks 
-- Anne Carpenter
-
-9:15 - 10:00 Introductions and motivations
-
-10:00 - 10:15 Morphological profiling workflow
-- Shantanu Singh
-- Walk through the workflow document
-
-10:15 - 10:30 Break
-
-10:30 - 12:00 Overview of typical profiling workflow (see below) 
-- 9 presentations
-
-12:00 Lunch is served
-
-12:00 - 13:00 Guest speakers
-- 15 mins + 5 mins transition
-- Paul Clemons
-- Rajiv Narayan
-- Jake Jaffe
-
-13:00 - 13:30 Break
-
-13:30 - 15:00 Overview of typical profiling workflow (see below) 
-- 9 presentations
-
-15:00 - 15:15 Break
-
-15:15 - 17:00 Hack!
-- Plan TBD
-
+| Time | Description | Person |
+| :----| :---------- | :-- |
+| 8:30 - 9:00 | Registration ||
+| 9:00 - 9:15 | Welcoming remarks | Anne Carpenter |
+| 9:15 - 10:00 | Introductions and motivations | All participants |
+| 10:00 - 10:15 | Profiling workflow - walkthrough | Shantanu Singh |
+| 10:15 - 10:30 | Break | - |
+| 10:30 - 12:00 | Overview of typical profiling workflow | All participants (9 groups)|
+| 12:00 | Lunch is served | - |
+| 12:00 - 13:00 | Guest lectures | Paul Clemons, Rajiv Narayan, Jake Jaffe |
+| 13:00 - 13:30 | Break | - |
+| 13:30 - 15:00 | Overview of typical profiling workflow | All participants (9 groups)|
+| 15:00 - 15:15 | Break | - |
+| 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
 
 ## Thu May 12, 2016
 
-9:00 - 9:40 Guest speakers
-- 15 mins + 5 mins transition
-- Noam Shoresh (tbd)
-- Itay Tirosh / Karthik Shekhar  (tbd)
-
-9:40 - 12:00 Hack!
-- Plan TBD
-
-12:00 Lunch is served
-
-12:00 - 17:00 Hack!
-- Plan TBD
-
-17:00 Evening out in Cambridge / Boston
-
+| Time | Description | Person |
+| :----| :---------- | :-- |
+| 9:00 -  9:40 | Guest lectures | (tbd) Noam Shoresh, Itay Tirosh / Karthik Shekhar (tbd) 
+| 9:40 - 12:00 | Hack! (Plan TBD) | All participants | 
+| 12:00 | Lunch is served | - |
+| 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
+| 17:00 | Evening out in Cambridge / Boston | - |
 
 --- 
 

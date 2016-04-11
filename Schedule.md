@@ -26,7 +26,7 @@
 
 13:00 - 13:30 Break
 
-13:30 - 15:00 Overview of typical profiling workflow 
+13:30 - 15:00 [Overview of typical profiling workflow](#what-is-profiling-workflow)
 - 9 presentations
 
 15:00 - 15:15 Break
@@ -55,7 +55,7 @@
 
 --- 
 
-## Typical profiling workflow  
+## Typical profiling workflow  <a id="what-is-profiling-workflow"></a>
 
 - 1 member from each group presents their typical profiling workflow 
 - 8 mins talk + 2 mins transition 

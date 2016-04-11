@@ -5,12 +5,12 @@
 | 08:30 - 09:00 | Registration ||
 | 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
 | 09:15 - 09:45 | Introductions and motivations | All participants |
-| 09:45 - 11:15 | Overview of typical profiling workflow | All participants (9 groups)|
+| 09:45 - 11:15 | Overview of typical profiling workflow | All participants (9 groups) (See below - Typical profiling workflow)|
 | 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
 | 11:30 - 12:30 | Guest lectures | Paul Clemons, Rajiv Narayan, Jake Jaffe |
 | 13:00 - 13:30 | Break | - |
-| 13:30 - 15:00 | Overview of typical profiling workflow | All participants (9 groups)|
+| 13:30 - 15:00 | Overview of typical profiling workflow | All participants (9 groups) (See below - Typical profiling workflow)|
 | 15:00 - 15:15 | Break | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
 

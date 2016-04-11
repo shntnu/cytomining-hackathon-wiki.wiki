@@ -55,7 +55,7 @@
 
 --- 
 
-## Typical profiling workflow  <a id="what-is-profiling-workflow"></a>
+## <a id="what-is-profiling-workflow"></a>Typical profiling workflow  
 
 - 1 member from each group presents their typical profiling workflow 
 - 8 mins talk + 2 mins transition 

@@ -1,5 +1,3 @@
-Welcome participants of the [Cytomining hackathon](http://hack.cytominr.org/)! 
-
 Here is an outline of a typical data analysis workflow for morphological profiling; this will provide a structure for the event.
 
 Please contribute! 

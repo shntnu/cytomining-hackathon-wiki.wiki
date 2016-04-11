@@ -13,7 +13,7 @@
 
 10:15 - 10:30 Break
 
-10:30 - 12:00 Overview of typical profiling workflow 
+10:30 - 12:00 Overview of typical profiling workflow (see below) 
 - 9 presentations
 
 12:00 Lunch is served
@@ -26,7 +26,7 @@
 
 13:00 - 13:30 Break
 
-13:30 - 15:00 [Typical profiling workflow](#what-is-profiling-workflow)
+13:30 - 15:00 Overview of typical profiling workflow (see below) 
 - 9 presentations
 
 15:00 - 15:15 Break

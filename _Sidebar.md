@@ -16,6 +16,7 @@
 - [[de Boer|de Boer-lab-workflow]]
 - [[Frey|Frey-lab-workflow]]
 - [[Horvath|Horvath-lab-workflow]]
+- [[Huber|Huber-lab-workflow]]
 - [[Jaensch|Jaensch-lab-workflow]]
 - [[Jaffe|Jaffe-lab-workflow]]
 - [[Jones|Jones-lab-workflow]]

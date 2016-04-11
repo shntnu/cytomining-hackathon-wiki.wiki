@@ -1,14 +1,14 @@
 ## Wed May 11, 2016
 
-| Time | Description | Person |
-| :-------| :---------- | :-- |
+| Time          | Description | Who    |
+| :-------------| :---------- | :----- |
 | 08:30 - 09:00 | Registration ||
 | 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
 | 09:15 - 10:00 | Introductions and motivations | All participants |
 | 10:00 - 10:15 | Profiling workflow - walkthrough | Shantanu Singh |
 | 10:15 - 10:30 | Break | - |
 | 10:30 - 12:00 | Overview of typical profiling workflow | All participants (9 groups)|
-| 12:00 | Lunch is served | - |
+| 12:00         | Lunch is served | - |
 | 12:00 - 13:00 | Guest lectures | Paul Clemons, Rajiv Narayan, Jake Jaffe |
 | 13:00 - 13:30 | Break | - |
 | 13:30 - 15:00 | Overview of typical profiling workflow | All participants (9 groups)|
@@ -17,8 +17,8 @@
 
 ## Thu May 12, 2016
 
-| Time | Description | Person |
-| :----| :---------- | :-- |
+| Time          | Description | Who    |
+| :-------------| :---------- | :----- |
 | 9:00 -  9:40 | Guest lectures | (tbd) Noam Shoresh, Itay Tirosh / Karthik Shekhar (tbd) 
 | 9:40 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00 | Lunch is served | - |

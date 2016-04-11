@@ -47,6 +47,7 @@
 1. Clemons (Broad Comp. Chem. Bio)
 1. de Boer (Maastricht U)
 1. Frey (U Toronto)
+1. Huber (EMBL Heidelberg)
 1. Horvath (Hungarian Acad of Sciences)
 1. Jaensch (Janssen )
 1. Jaffe (Broad Comp. Proteomics)

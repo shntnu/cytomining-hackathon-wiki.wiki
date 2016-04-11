@@ -1,10 +1,10 @@
 ## Wed May 11, 2016
 
 | Time | Description | Person |
-| :----| :---------- | :-- |
-| 8:30 - 9:00 | Registration ||
-| 9:00 - 9:15 | Welcoming remarks | Anne Carpenter |
-| 9:15 - 10:00 | Introductions and motivations | All participants |
+| :-----| :---------- | :-- |
+| 08:30 - 09:00 | Registration ||
+| 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
+| 09:15 - 10:00 | Introductions and motivations | All participants |
 | 10:00 - 10:15 | Profiling workflow - walkthrough | Shantanu Singh |
 | 10:15 - 10:30 | Break | - |
 | 10:30 - 12:00 | Overview of typical profiling workflow | All participants (9 groups)|

@@ -18,11 +18,11 @@
 
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
-| 9:00 -  9:40 | Guest lectures | (tbd) Noam Shoresh, Itay Tirosh, Karthik Shekhar | 
-| 9:40 - 12:00 | Hack! (Plan TBD) | All participants | 
-| 12:00 | Lunch is served | - |
+| 09:00 - 09:40 | Guest lectures | (tbd) Noam Shoresh, Itay Tirosh, Karthik Shekhar | 
+| 09:40 - 12:00 | Hack! (Plan TBD) | All participants | 
+| 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
-| 17:00 | Evening out in Cambridge / Boston | - |
+| 17:00         | Evening out in Cambridge / Boston | - |
 
 --- 
 

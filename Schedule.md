@@ -62,7 +62,7 @@
 - Prep:
  - Prepare slides
  - Update the workflow document with details and references
-- Presentation not required if the workflow or algorithms need to remain confidential/proprietary
+ - Presentation not required if the workflow or algorithms need to remain confidential/proprietary
 --- 
 
 ## Groups

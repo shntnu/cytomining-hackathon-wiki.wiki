@@ -6,5 +6,5 @@
 [[Workflow|Data-analysis-workflow-for-morphological-profiling]]
 
 
-Groups
+### Groups
 - [[Carpenter]]

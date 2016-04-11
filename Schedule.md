@@ -1,7 +1,7 @@
 ## Wed May 11, 2016
 
 | Time | Description | Person |
-| :-----| :---------- | :-- |
+| :-------| :---------- | :-- |
 | 08:30 - 09:00 | Registration ||
 | 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
 | 09:15 - 10:00 | Introductions and motivations | All participants |

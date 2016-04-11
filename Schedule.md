@@ -63,8 +63,8 @@
 - 1 member from each group presents their profiling best practices
 - 8 mins talk + 2 mins transition 
 - Prep:
--- Prepare slides
--- Update the workflow document with details and references
+ - Prepare slides
+ - Update the workflow document with details and references
 
 --- 
 

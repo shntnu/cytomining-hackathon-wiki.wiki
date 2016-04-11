@@ -12,21 +12,20 @@ similarity methods – discuss mp-p-value, amongst other items
 
 ***
 
-single-cell RNA-seq
+single-cell RNA-seq stuff
 
 workshop:
-http://pklab.med.harvard.edu/scw2014/
-http://pklab.med.harvard.edu/scw2014/subpop_tutorial.html
+- http://pklab.med.harvard.edu/scw2014/
+- http://pklab.med.harvard.edu/scw2014/subpop_tutorial.html
 
 papers:
-http://www.nature.com/nbt/journal/v33/n2/full/nbt.3102.html (Anne had
-pointed us to this before)
-http://www.nature.com/nrg/journal/v16/n3/full/nrg3833.html (review)
+- http://www.nature.com/nbt/journal/v33/n2/full/nbt.3102.html
+- http://www.nature.com/nrg/journal/v16/n3/full/nrg3833.html (review)
 
 toolboxes:
-https://github.com/hms-dbmi/scde
-https://github.com/satijalab/seurat
-https://github.com/cole-trapnell-lab/monocle-release
-https://github.com/PMBio/scLVM
+- https://github.com/hms-dbmi/scde
+- https://github.com/satijalab/seurat
+- https://github.com/cole-trapnell-lab/monocle-release
+- https://github.com/PMBio/scLVM
 
 ***

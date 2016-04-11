@@ -1,5 +1,3 @@
-
-
 ## Wed May 11, 2016
 
 8:30 - 9:00 Registration

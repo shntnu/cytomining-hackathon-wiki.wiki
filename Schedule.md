@@ -4,8 +4,9 @@
 | :-------------| :---------- | :----- |
 | 08:30 - 09:00 | Registration ||
 | 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
-| 09:15 - 10:00 | Introductions and motivations | All participants |
-| 10:00 - 11:30 | Overview of typical profiling workflow | All participants (9 groups)|
+| 09:15 - 09:45 | Introductions and motivations | All participants |
+| 09:45 - 11:15 | Overview of typical profiling workflow | All participants (9 groups)|
+| 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
 | 11:30 - 12:30 | Guest lectures | Paul Clemons, Rajiv Narayan, Jake Jaffe |
 | 13:00 - 13:30 | Break | - |

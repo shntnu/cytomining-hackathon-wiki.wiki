@@ -21,7 +21,7 @@
 12:00 - 13:00 Guest speakers
 - 15 mins + 5 mins transition
 - Paul Clemons
-- Aravind Subramanian
+- Rajiv Narayan
 - Jake Jaffe
 
 13:00 - 13:30 Break
@@ -39,8 +39,8 @@
 
 9:00 - 9:40 Guest speakers
 - 15 mins + 5 mins transition
-- Noam Shoresh
-- Itay Tirosh / Karthik Shekhar 
+- Noam Shoresh (tbd)
+- Itay Tirosh / Karthik Shekhar  (tbd)
 
 9:40 - 12:00 Hack!
 - Plan TBD

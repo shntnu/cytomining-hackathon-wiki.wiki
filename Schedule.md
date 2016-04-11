@@ -13,7 +13,7 @@
 
 10:15 - 10:30 Break
 
-10:30 - 12:00 Current best practices for profiling 
+10:30 - 12:00 Overview of typical profiling workflow 
 - 9 presentations
 
 12:00 Lunch is served
@@ -26,7 +26,7 @@
 
 13:00 - 13:30 Break
 
-13:30 - 15:00 Current best practices for profiling 
+13:30 - 15:00 Overview of typical profiling workflow 
 - 9 presentations
 
 15:00 - 15:15 Break
@@ -42,7 +42,7 @@
 - Noam Shoresh
 - Itay Tirosh / Karthik Shekhar 
 
-9:40 - 12:00 !Hack
+9:40 - 12:00 Hack!
 - Plan TBD
 
 12:00 Lunch is served
@@ -53,17 +53,16 @@
 17:00 Evening out in Cambridge / Boston
 
 
-
 --- 
 
-## Current best practices for profiling 
+## Typical profiling workflow  
 
-- 1 member from each group presents their profiling best practices
+- 1 member from each group presents their typical profiling workflow 
 - 8 mins talk + 2 mins transition 
 - Prep:
  - Prepare slides
  - Update the workflow document with details and references
-
+- Presentation not required if the workflow or algorithms need to remain confidential/proprietary
 --- 
 
 ## Groups

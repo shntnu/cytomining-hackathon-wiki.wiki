@@ -42,6 +42,7 @@
 
 ## Groups
 
+1. Andrews (Sunnybrook Health Sciences)
 1. Bakal (Inst. Cancer Research London)
 1. Borgeson (Recursion)
 1. Boutros (German Cancer Research Center)
@@ -52,7 +53,7 @@
 1. Frey (U Toronto)
 1. Horvath (Hungarian Acad of Sciences)
 1. Huber (EMBL Heidelberg)
-1. Jaensch (Janssen )
+1. Jaensch (Janssen)
 1. Jaffe (Broad Comp. Proteomics)
 1. Jones (Harvard)
 1. Nelson (Google Research)

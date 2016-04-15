@@ -20,7 +20,8 @@
 
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
-| 09:00 - 09:40 | Guest lectures | (tbd) Noam Shoresh, Itay Tirosh, Karthik Shekhar | 
+| 09:00 - 09:20 | Guest lecture | Karthik Shekhar | 
+| 09:20 - 09:40 | Guest lecture | (tbd) Noam Shoresh | 
 | 09:40 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 

@@ -21,6 +21,7 @@
 - [[Jaensch|Jaensch-lab-workflow]]
 - [[Jaffe|Jaffe-lab-workflow]]
 - [[Jones|Jones-lab-workflow]]
+- [[Linington|Linington-lab-workflow]]
 - [[Nelson|Nelson-lab-workflow]]
 - [[Pelkmans|Pelkmans-lab-workflow]]
 - [[Qiu|Qiu-lab-workflow]]

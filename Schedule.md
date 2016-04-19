@@ -56,6 +56,7 @@
 1. Jaensch (Janssen)
 1. Jaffe (Broad Comp. Proteomics)
 1. Jones (Harvard)
+1. Linington (Simon Fraser U)
 1. Nelson (Google Research)
 1. Pelkmans (U Zurich)
 1. Qiu (Georgia Tech)

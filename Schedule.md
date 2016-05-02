@@ -14,15 +14,15 @@
 | 13:00 - 13:30 | Break | - |
 | 13:30 - 15:00 | Overview of typical profiling workflow | Batch 2 - 9 participant groups |
 | 15:00 - 15:15 | Break | - |
-| 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
+| 15:15 - 15:30 | Guest lecture | (tbd) Noam Shoresh | 
+| 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
 
 ## Thu May 12, 2016
 
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
 | 09:00 - 09:20 | Guest lecture | Karthik Shekhar | 
-| 09:20 - 09:40 | Guest lecture | (tbd) Noam Shoresh | 
-| 09:40 - 12:00 | Hack! (Plan TBD) | All participants | 
+| 09:20 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
 | 17:00         | Evening out in Cambridge / Boston | - |

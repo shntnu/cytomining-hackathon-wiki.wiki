@@ -14,7 +14,7 @@
 | 13:00 - 13:30 | Break | - |
 | 13:30 - 15:00 | Overview of typical profiling workflow | Batch 2 - 9 participant groups |
 | 15:00 - 15:15 | Break | - |
-| 15:15 - 15:30 | Guest lecture | (tbd) Noam Shoresh | 
+| 15:15 - 15:30 | Guest lecture | Noam Shoresh | 
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
 
 ## Thu May 12, 2016

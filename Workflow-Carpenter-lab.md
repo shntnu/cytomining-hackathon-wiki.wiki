@@ -1,7 +1,8 @@
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-Classify mechanism-of-action of compounds **[TODO]**
+Biological problems: Identifying mechanism-of-action of compounds, identifying targets, grouping disease-associated alleles, functional annotation of genes. 
+Types of perturbations: Compounds, knockdown using RNAi reagents,  overexpression using ORF constructs, disease.
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
@@ -52,7 +53,9 @@ In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used Spear
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
-(How we do it)
+- To group perturbations, we typically use hierarchical clustering. 
+- To identify which perturbations have a distinct profile, we use the following procedure. Assume that each perturbation has ```k``` replicates. For a given perturbation, we measure the median of the Pearson correlation between all its ```k``` replicates and consider its signature as distinct if this value is greater than a threshold. This threshold is typically the 95th percentile of a null distribution that constructed in the following way: randomly pick ```k``` profiles and compute the median Pearson correlation between them; repeat this process many times to build a null distribution.
+
 
 ---
 

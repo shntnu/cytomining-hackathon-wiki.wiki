@@ -49,6 +49,10 @@ _An appropriate similarity metric is crucial to the downstream analysis. Pearson
 
 In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used Spearman correlation to measure similarity between profiles. We later observed that, across several other experiments, Pearson correlation was more appropriate, based on downstream metrics such a replicate reproducibility and the biological relevance of clusters.
 
+## Downstream analysis / visualization
+_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
+
+(How we do it)
 ---
 
 ## References

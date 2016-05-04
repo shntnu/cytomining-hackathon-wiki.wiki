@@ -19,7 +19,7 @@ _Filter out or impute missing values in the data matrix._
 Rows with all entries as NA are removed from the data matrix. 
 
 ## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)_
+_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
 We use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370): "For each feature, the median and median absolute deviation were calculated across all untreated cells within a plate; feature values for all the cells in the plate were then normalized by subtracting the median and dividing by the median absolute deviation (MAD) times 1.4826. Features having MAD = 0 in any plate were excluded."
 

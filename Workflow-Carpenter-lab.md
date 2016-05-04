@@ -53,6 +53,7 @@ In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used Spear
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
 (How we do it)
+
 ---
 
 ## References

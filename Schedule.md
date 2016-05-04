@@ -1,3 +1,10 @@
+## Tuesday May 10, 2016
+
+| Time          | Description | Who    |
+| :-------------| :---------- | :----- |
+| 13:00 -  | Social event TBD | All invited, RSVP to imagingadmin@broadinstitute.org |
+| 18:00 -  | Dinner TBD | All invited, RSVP to imagingadmin@broadinstitute.org |
+
 ## Wed May 11, 2016
 
 | Time          | Description | Who    |

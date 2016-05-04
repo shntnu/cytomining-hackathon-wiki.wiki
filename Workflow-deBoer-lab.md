@@ -1,3 +1,12 @@
+Here is an [[example|Workflow-Carpenter-lab]] of the for morphological profiling data analysis workflow followed by the Carpenter lab. 
+
+Please write down the workflow that you use in your own group:
+- Provide references where relevant 
+- Add new steps if needed
+
+During the hackathon, each group will be allotted 8 minutes to present their workflow. 
+
+
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 

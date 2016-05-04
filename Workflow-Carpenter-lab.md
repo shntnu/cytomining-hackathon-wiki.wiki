@@ -6,7 +6,7 @@ We use CellProfiler to segment cells and extract features. For handling illumina
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-We use workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and [Bray 2016 (in revision)](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Bray_M_MiMB_Using_CP_for_QC_Revision1.pdf) to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
+We use the workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and [Bray 2016 (in revision)](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Bray_M_MiMB_Using_CP_for_QC_Revision1.pdf) to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._

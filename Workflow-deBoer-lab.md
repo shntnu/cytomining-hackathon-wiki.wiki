@@ -22,7 +22,7 @@ _Normalize cell features with respect to a reference distribution (e.g. by z-sco
 (How we do it)
 
 ## Transform features 
-_Transform features so that their distributions are standard - e.g. Gaussian_
+_Transform features as appropriate, e.g. log transform_
 
 (How we do it)
 

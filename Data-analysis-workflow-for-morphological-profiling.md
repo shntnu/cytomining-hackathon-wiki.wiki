@@ -1,4 +1,4 @@
-Here is an [[example|Workflow-Carpenter-lab]] of the for morphological profiling data analysis workflow followed by the Carpenter lab. 
+Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. 
 
 **Please write down the workflow that you use in your own group**:
 - Click on your group's name in the sidebar to the right and edit the page

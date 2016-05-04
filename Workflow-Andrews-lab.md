@@ -1,7 +1,7 @@
 _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
 
 ## Biological motivations
-_Biological problems addressed that use morphological profiling, types of perturbations that are profiled_
+_Biological problems addressed that use morphological profiling, types of perturbations that are profiled._
 
 (What we do)
 
@@ -21,12 +21,12 @@ _Filter out or impute missing values in the data matrix._
 (How we do it)
 
 ## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)_
+_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
 (How we do it)
 
 ## Transform features 
-_Transform features as appropriate, e.g. log transform_
+_Transform features as appropriate, e.g. log transform._
 
 (How we do it)
 
@@ -46,7 +46,7 @@ _Aggregate single-cell data from each well to create a per-well morphological pr
 (How we do it)
 
 ## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used_
+_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
 (How we do it)
 

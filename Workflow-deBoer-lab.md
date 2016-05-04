@@ -1,0 +1,51 @@
+## Image analysis and feature extraction
+_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
+
+<How we do it>
+
+## Image quality control
+_Flag/remove images that are affected by technical artifacts or segmentation errors._
+
+<How we do it>
+
+## Data cleaning
+_Filter out or impute missing values in the data matrix._
+
+<How we do it>
+
+## Normalize features
+_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)_
+
+<How we do it>
+
+## Transform features 
+_Transform features so that their distributions are standard - e.g. Gaussian_
+
+<How we do it>
+
+## Correct for systematic effects
+_Systematic noise such as plate effects need to handled._
+
+<How we do it>
+
+## Select features
+_Select features that are most informative, based on some appropriate criterion._
+
+<How we do it>
+
+## Create per-well profiles 
+_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
+
+<How we do it>
+
+## Measure similarity between profiles
+_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used_
+
+<How we do it>
+
+---
+
+## References
+* Ref 1
+* Ref 2
+* ...

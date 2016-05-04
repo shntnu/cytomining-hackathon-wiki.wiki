@@ -4,5 +4,6 @@ Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling dat
 - Click on your group's name in the sidebar to the right and edit the page
 - Provide references where relevant 
 - Add new steps if needed
+- Please be as comprehensive as possible
 
 During the hackathon, each group will be allotted 8 minutes to present their workflow. 

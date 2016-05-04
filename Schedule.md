@@ -57,7 +57,6 @@
 1. Jaffe (Broad Comp. Proteomics)
 1. Jones (Harvard)
 1. Linington (Simon Fraser U)
-1. Nelson (Google Research)
 1. Pelkmans (U Zurich)
 1. Qiu (Georgia Tech)
 1. Ross (Novartis High Throughput Biol.)

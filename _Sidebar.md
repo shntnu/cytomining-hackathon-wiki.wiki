@@ -22,7 +22,6 @@
 - [[Jaffe|Workflow-Jaffe-lab]]
 - [[Jones|Workflow-Jones-lab]]
 - [[Linington|Workflow-Linington-lab]]
-- [[Nelson|Workflow-Nelson-lab]]
 - [[Pelkmans|Workflow-Pelkmans-lab]]
 - [[Qiu|Workflow-Qiu-lab]]
 - [[Ross|Workflow-Ross-lab]]

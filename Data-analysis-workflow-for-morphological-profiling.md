@@ -1,6 +1,6 @@
 Here is an [[example|Workflow-Carpenter-lab]] of a typical data analysis workflow for morphological profiling. 
 
-Please contribute! 
-- For each step, write down how you do it in your own work.
+Please write down the workflow that you use in your own group. 
+- Click on your group's name in the side bar 
 - Provide references where relevant 
 - Add new steps 

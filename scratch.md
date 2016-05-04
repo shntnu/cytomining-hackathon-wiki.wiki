@@ -1,18 +1,22 @@
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
+Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features.
 
-We use CellProfiler to segment cells and extract features. For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1371/journal.pone.0131370) correct intensity values across each field of view to handle uneven illumination. 
+Examples:
+* In [(Gustafsdottir 2013)](http://dx.doi.org/10.1371/journal.pone.0080999), [(Wawer 2014)](http://dx.doi.org/10.1073/pnas.1410933111), and [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), CellProfiler is used to extract features.
+* In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf), EBImage is used to extract features.
+* In Carpenter lab publications, the illumination correction approach described in [(Singh 2014)](http://dx.doi.org/10.1371/journal.pone.0131370) is used to correct intensity values across each field of view to handle uneven illumination. 
 
 ## Image quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
+Flag/remove images that are affected by technical artifacts or segmentation errors. 
 
-We use workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and [Bray 2016 (in revision)](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Bray_M_MiMB_Using_CP_for_QC_Revision1.pdf) to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
+Examples:
+* In Carpenter lab publications, the workflow described in ([Bray 2012](http://dx.doi.org/10.1177/1087057111420292) and [Bray 2016 (in revision)](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Bray_M_MiMB_Using_CP_for_QC_Revision1.pdf) is used to remove images affected by out-of-focus and debris/saturation issues, using CellProfiler and CellProfiler Analyst.
 
 ## Data cleaning
-_Filter out or impute missing values in the data matrix._
+Filter out or impute missing values in the data matrix. 
 
-Rows containing a missing value were removed from the data matrix
-
+Examples:
+* In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), rows containing a missing value were removed from the data matrix
 
 ## Normalize features
 Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)

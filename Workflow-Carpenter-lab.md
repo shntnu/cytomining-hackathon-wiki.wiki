@@ -24,7 +24,7 @@ _Normalize cell features with respect to a reference distribution (e.g. by z-sco
 We use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370): "For each feature, the median and median absolute deviation were calculated across all untreated cells within a plate; feature values for all the cells in the plate were then normalized by subtracting the median and dividing by the median absolute deviation (MAD) times 1.4826. Features having MAD = 0 in any plate were excluded."
 
 ## Transform features 
-_Transform features as appropriate, e.g. log transform_
+_Transform features as appropriate, e.g. log transform._
 
 We typically do not perform any transformations. 
 We note that other labs do: In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf): "All feature data were subjected to a variance-stabilising transformation [(Huber et al., 2002)](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96) that interpolates between the logarithm function for large values and a linear function around 0. The transformation reduced heteroskedasticity and improved the fit of the multiplicative model, which was verified by the concentration of residuals around 0."
@@ -45,7 +45,7 @@ _Aggregate single-cell data from each well to create a per-well morphological pr
 We use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), where, for each of the wells, the median for each feature is computed across the cells in the well.
 
 ## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used_
+_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
 In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used Spearman correlation to measure similarity between profiles. We later observed that, across several other experiments, Pearson correlation was more appropriate, based on downstream metrics such a replicate reproducibility and the biological relevance of clusters.
 

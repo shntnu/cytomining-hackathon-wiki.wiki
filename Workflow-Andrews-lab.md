@@ -1,7 +1,7 @@
 _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
 
 ## Biological motivations
-_Biological problems you address in your lab that uses morphological profiling? The kinds of perturbations you are comparing_
+_Biological problems addressed that use morphological profiling, types of perturbations that are profiled_
 
 (What we do)
 
@@ -49,6 +49,9 @@ _Aggregate single-cell data from each well to create a per-well morphological pr
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used_
 
 (How we do it)
+
+## Downstream analysis / visualization
+_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
 ---
 

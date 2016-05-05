@@ -49,7 +49,9 @@ In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used PCA t
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-We use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), where, for each of the wells, the median for each feature is computed across the cells in the well.
+We typically use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), where, for each of the wells, the median for each feature is computed across the cells in the well.
+
+We are actively working on alternate methods.
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._

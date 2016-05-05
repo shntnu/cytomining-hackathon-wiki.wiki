@@ -47,29 +47,3 @@
 
 --- 
 
-## Groups
-
-1. Andrews (Sunnybrook Health Sciences)
-1. Bakal (Inst. Cancer Research London)
-1. Borgeson (Recursion)
-1. Boutros (German Cancer Research Center)
-1. Carpenter (Broad Imaging Platform)
-1. Carragher (U Edinburgh)
-1. Clemons (Broad Comp. Chem. Bio)
-1. de Boer (Maastricht U)
-1. Frey (U Toronto)
-1. Horvath (Hungarian Acad of Sciences)
-1. Huber (EMBL Heidelberg)
-1. Jaensch (Janssen)
-1. Jaffe (Broad Comp. Proteomics)
-1. Jones (Harvard)
-1. Linington (Simon Fraser U)
-1. Pelkmans (U Zurich)
-1. Qiu (Georgia Tech)
-1. Ross (Novartis High Throughput Biol.)
-1. Rees (Swansea U)
-1. Subramanian (Broad Connectivity Map)
-1. Sundaramurthy (Nat. Center for Biol. Sciences)
-
---- 
-

@@ -12,14 +12,14 @@
 | 08:30 - 09:00 | Registration and breakfast ||
 | 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
 | 09:15 - 09:45 | Introductions and motivations | All participants |
-| 09:45 - 11:15 | Overview of typical profiling workflow | Batch 1 - 9 participant groups |
+| 09:45 - 11:15 | Overviews of typical profiling workflow | First batch of participants |
 | 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
 | 11:30 - 11:45 | Guest lecture | Paul Clemons |
 | 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
 | 12:10 - 12:30 | Guest lecture | Jake Jaffe |
 | 13:00 - 13:30 | Break | - |
-| 13:30 - 15:00 | Overview of typical profiling workflow | Batch 2 - 9 participant groups |
+| 13:30 - 15:00 | Overviews of typical profiling workflow | Second batch of participants |
 | 15:00 - 15:15 | Break | - |
 | 15:15 - 15:30 | Guest lecture | Noam Shoresh | 
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 

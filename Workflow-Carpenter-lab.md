@@ -36,7 +36,9 @@ We note that other labs do: In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.
 ## Correct for systematic effects
 _Systematic noise such as plate effects need to handled._
 
-We visualize cell counts and intensity features in heatmap (using the plate layout) and then apply median polish if we observe systematic patterns across the plate.
+We visualize cell counts and intensity features in heatmap (using the plate layout) and then apply median polish if we observe systematic patterns across the plate. In one of our experiments we found that by applying median polish, the percentage of treatments with a strong signature increased from 23% to 49%:
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/ta-orf-effect-of-median-polish.png" width="400">
+ 
 
 ## Select features
 _Select features that are most informative, based on some appropriate criterion._

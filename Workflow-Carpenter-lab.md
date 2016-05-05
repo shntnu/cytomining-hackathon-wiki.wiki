@@ -10,6 +10,7 @@ _Use image analysis software to extract features from images. This results in a 
 - We use CellProfiler to segment cells and extract features. 
 - For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1111/jmi.12178) correct intensity values across each field of view to handle uneven illumination. From (Singh 2014): "We have found that a straightforward approach to retrospective illumination correction (Jones et al., 2006) works well in practice for high-throughput microscopy experiments; here we validate its use. The approach is as follows. The ICF is calculated by averaging all images in an experimental batch (usually, all images for a particular channel from a particular multi-well plate), followed by smoothing using a median filter. Then, each image is corrected by dividing it by the ICF. For the results presented in this paper, we have used a median filter with window size = 500 pixels for the smoothing (Fig. 1)."
 - From (Singh 2014): Illumination correction improves accuracy of mechanism-of-action classification of compounds by 6% even though these images have already been white-referenced using the microscope's software. Confusion matrices show classification accuracy without the proposed method of correction (top) and with correction (bottom). ICFs were computed by plate-wise grouping of images.
+
 <img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/jmi12178-fig-0002.png" width="400">
 
 ## Image quality control
@@ -37,8 +38,8 @@ We note that other labs do: In [(Fischer 2015)](http://dx.doi.org/10.7554/eLife.
 _Systematic noise such as plate effects need to handled._
 
 We visualize cell counts and intensity features in heatmap (using the plate layout) and then apply median polish if we observe systematic patterns across the plate. In one of our experiments we found that by applying median polish, the percentage of treatments with a strong signature increased from 23% to 49%:
-<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/ta-orf-effect-of-median-polish.png" width="400">
- 
+
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/ta-orf-median-polish.png" width="400">
 
 ## Select features
 _Select features that are most informative, based on some appropriate criterion._

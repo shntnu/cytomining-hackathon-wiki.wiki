@@ -35,8 +35,8 @@ _Systematic noise such as plate effects need to handled._
 
 (How we do it)
 
-## Select features
-_Select features that are most informative, based on some appropriate criterion._
+## Select features / reduce dimensionality
+_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
 (How we do it)
 

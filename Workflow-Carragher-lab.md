@@ -32,7 +32,7 @@ We use a robust z-score to scale and center the values per feature.
 
 We visualise plate maps as a heatmap by cell count and first principal component to detect systematic effects. Plates are removed if systematic effects are observed. Unfortunately we use plate layouts that prevent the use of a median polish.
 
-## Select features
+## Select features / reduce dimensionality
 
 1. Features are selected by removing pairs of highly correlated features - `caret::findCorrelation()`)
 

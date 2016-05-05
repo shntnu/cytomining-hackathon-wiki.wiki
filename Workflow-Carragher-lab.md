@@ -1,54 +1,58 @@
-_**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
+## Biological Motivations
+
+We are interested in identifying and classifying mechanism of action of known and unknown compounds, target deconvolution coupling high-content imaging with proteomics. Screening known and unknown compounds against complex disease models to better predict *in vivo* efficacy.
 
 
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-(How we do it)
+We use a mixture of CellProfiler and MetaXpress (Molecular Devices) to segment and extract measurements from cells. The choice of software depends on the lab member, the number of images and the complexity of the assay.
 
 ## Image quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-(How we do it)
+To detect debris and out-of-focus images, we find outliers in the ImageQuality measurements produced by CellProfiler.
+
+- PowerLogLogSlope [\[1\]](http://jbx.sagepub.com/content/17/2/266) (DAPI/Hoechst channel), remove images > 3rd quartile + 1.5 * IQR.
+- Hampel outlier test on all ImageQuality metrics. Remove images that are outliers in a large proportion of metrics.
+- Remove images with none of very few cells.
 
 ## Data cleaning
-_Filter out or impute missing values in the data matrix._
 
-(How we do it)
+1. Identify columns that contain all `NA` values.
+2. Remove rows containing any `NA` values, subsetting the data by `complete.cases()`. 
 
 ## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)_
 
-(How we do it)
+This varies depending on the assay. A typical approach would be to take the median value of the negative control per plate, per feature: and subtract this value from the treated wells. Another approach is to divide by the negative control median, this centres the values on the negative control although skews the data toward positive values.
 
 ## Transform features 
-_Transform features as appropriate, e.g. log transform_
 
-(How we do it)
+We use a robust z-score to scale and center the values per feature.
 
 ## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
 
-(How we do it)
+We visualise plate maps as a heatmap by cell count and first principal component to detect systematic effects. Plates are removed if systematic effects are observed. Unfortunately we use plate layouts that prevent the use of a median polish.
 
 ## Select features
-_Select features that are most informative, based on some appropriate criterion._
 
-(How we do it)
+1. Features are selected by removing pairs of highly correlated features - `caret::findCorrelation()`)
+
+2. Features are removed that have little to no variance - `caret::nearZeroVar()`
+
+3. Features are removed if they have poor correlation between negative and positive control replicates
+
+- If there is an informative positive control, then we use a random forest to classify positive and negatice controls, and then select features based on those that most decrease classification accuracy if they were removed.
+
+- PCA, using number of principal components that capture x proportion of the variance.
 
 ## Create per-well profiles 
-_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-(How we do it)
+We aggregate each feature by the median for that well.
 
 ## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used_
 
-(How we do it)
+Typically Manhattan distance (l1 norm) or Spearman correlation between profiles.
 
 ---
 
 ## References
-* Ref 1
-* Ref 2
-* ...
+* [1] Bray, M-A, Fraser A.N., Hasaka T.P. & Carpenter A.E. [Workflow and metrics for image quality control in large-scale high-content screens](http://jbx.sagepub.com/content/17/2/266). J. Biomol. Screen. 17(2):135-143 (2012).

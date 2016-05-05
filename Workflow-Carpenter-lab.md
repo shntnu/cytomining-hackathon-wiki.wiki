@@ -49,9 +49,11 @@ In [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), we used PCA t
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-We typically use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), where, for each of the wells, the median for each feature is computed across the cells in the well.
+- We typically use the approach described in [(Singh 2015)](http://dx.doi.org/10.1371/journal.pone.0131370), where, for each of the wells, the median for each feature is computed across the cells in the well.
 
-We are actively working on alternate methods.
+- In [(Ljosa 2013)](http://dx.doi.org/10.1177/1087057113503553) compared different approaches of creating profiles from single-cell data, and found that  relatively simple methods – that of aggregating per-cell values using mean or median - performed similar to or better than methods that used more sophisticated methods of modeling single cell data to create profiles. From (Ljosa 2013): "Several profiling methods have been proposed, but little is known about their comparative performance, impeding the wider adoption and further development of image-based profiling. We compared these methods by applying them to a widely applicable assay of cultured cells and measuring the ability of each method to predict the MOA of a compendium of drugs. A very simple method that is based on population means performed as well as methods designed to take advantage of the measurements of individual cells. This is surprising because many treatments induced a heterogeneous phenotypic response across the cell population in each sample. Another simple method, which performs factor analysis on the cellular measurements before averaging them, provided substantial improvement and was able to predict MOA correctly for 94% of the treatments in our ground-truth set."
+
+- We are actively working on alternate methods for creating profiles.
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
@@ -73,6 +75,7 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 * [Fischer 2015] Fischer, B. et al. [A map of directional genetic interactions in a metazoan cell.](http://dx.doi.org/10.7554/eLife.05464#sthash.YCyZVYX4.dpuf). Elife 4, (2015).
 * [Gustafsdottir 2013] Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
 * [Huber 2002] Huber, W., von Heydebreck, A., Sültmann, H., Poustka, A. & Vingron, M. [Variance stabilization applied to microarray data calibration and to the quantification of differential expression](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96). Bioinformatics 18, S96–S104 (2002).
+* [Ljosa 2013] Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. [Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment](http://dx.doi.org/10.1177/1087057113503553). J Biomol Screen. 2013;18: 1321–1329.
 * [Singh 2015] Singh, S. et al. [Morphological Profiles of RNAi-Induced Gene Knockdown Are Highly Reproducible but Dominated by Seed Effects.](http://dx.doi.org/10.1371/journal.pone.0131370) PLoS One 10, e0131370 (2015).
 * [Singh 2014] Singh S, Bray M-A, Jones TR, Carpenter AE. [Pipeline for illumination correction of images for high-throughput microscopy.](http://dx.doi.org/10.1111/jmi.12178) J Microsc. 2014;256: 231–236.
 * [Wawer 2014] Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).

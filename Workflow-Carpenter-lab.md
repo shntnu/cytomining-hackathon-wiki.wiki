@@ -63,7 +63,7 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 
 - To group perturbations, we typically use hierarchical clustering. 
 - To identify which perturbations have a distinct profile, we use the following procedure. Assume that each perturbation has ```k``` replicates. For a given perturbation, we measure the median of the Pearson correlation between all its ```k``` replicates and consider its signature as distinct if this value is greater than a threshold. This threshold is typically the 95th percentile of a null distribution that constructed in the following way: randomly pick ```k``` profiles and compute the median Pearson correlation between them; repeat this process many times to build a null distribution.
-
+- We often find that displaying a correlation matrix is very helpful to get a sense of the data structure and identify whether groupings make sense.
 
 ---
 

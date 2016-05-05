@@ -19,7 +19,7 @@
 - [[Horvath (Hungarian Acad of Sciences)|Workflow-Horvath-lab]]
 - [[Huber (EMBL Heidelberg)|Workflow-Huber-lab]]
 - [[Jaensch (Janssen)|Workflow-Jaensch-lab]]
-- [[Jaffe(Broad Comp. Proteomics)|Workflow-Jaffe-lab]]
+- [[Jaffe (Broad Comp. Proteomics)|Workflow-Jaffe-lab]]
 - [[Jones (Harvard)|Workflow-Jones-lab]]
 - [[Linington (Simon Fraser U)|Workflow-Linington-lab]]
 - [[Pelkmans (U Zurich)|Workflow-Pelkmans-lab]]

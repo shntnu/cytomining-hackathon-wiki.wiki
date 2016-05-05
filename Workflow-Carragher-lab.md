@@ -1,4 +1,4 @@
-## Biological Motivations
+## Biological motivations
 
 We are interested in identifying and classifying mechanism of action of known and unknown compounds, target deconvolution coupling high-content imaging with proteomics. Screening known and unknown compounds against complex disease models to better predict *in vivo* efficacy.
 
@@ -51,6 +51,9 @@ We aggregate each feature by the median for that well.
 ## Measure similarity between profiles
 
 Typically Manhattan distance (l1 norm) or Spearman correlation between profiles.
+
+## Downstream analysis / visualization
+_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
 ---
 

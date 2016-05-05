@@ -7,7 +7,7 @@ _Biological problems addressed by your group that use morphological profiling an
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-We use CellProfiler to segment cells and extract features. For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1111/jmi.12178) correct intensity values across each field of view to handle uneven illumination. 
+We use CellProfiler to segment cells and extract features. For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1111/jmi.12178) correct intensity values across each field of view to handle uneven illumination. From (Singh 2014): "We have found that a straightforward approach to retrospective illumination correction (Jones et al., 2006) works well in practice for high-throughput microscopy experiments; here we validate its use. The approach is as follows. The ICF is calculated by averaging all images in an experimental batch (usually, all images for a particular channel from a particular multi-well plate), followed by smoothing using a median filter. Then, each image is corrected by dividing it by the ICF. For the results presented in this paper, we have used a median filter with window size = 500 pixels for the smoothing (Fig. 1)."
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
@@ -67,4 +67,3 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 * [Singh 2015] Singh, S. et al. [Morphological Profiles of RNAi-Induced Gene Knockdown Are Highly Reproducible but Dominated by Seed Effects.](http://dx.doi.org/10.1371/journal.pone.0131370) PLoS One 10, e0131370 (2015).
 * [Singh 2014] Singh S, Bray M-A, Jones TR, Carpenter AE. [Pipeline for illumination correction of images for high-throughput microscopy.](http://dx.doi.org/10.1111/jmi.12178) J Microsc. 2014;256: 231–236.
 * [Wawer 2014] Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).
-

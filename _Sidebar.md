@@ -15,7 +15,7 @@
 - [[Carragher (U Edinburgh)|Workflow-Carragher-lab]]
 - [[Clemons (Broad Comp. Chem. Bio)|Workflow-Clemons-lab]]
 - [[de Boer (Maastricht U)|Workflow-deBoer-lab]]
-- [[Frey|Workflow-Frey-lab]]
+- [[Frey (U Toronto)|Workflow-Frey-lab]]
 - [[Horvath (Hungarian Acad of Sciences)|Workflow-Horvath-lab]]
 - [[Huber (EMBL Heidelberg)|Workflow-Huber-lab]]
 - [[Jaensch (Janssen)|Workflow-Jaensch-lab]]

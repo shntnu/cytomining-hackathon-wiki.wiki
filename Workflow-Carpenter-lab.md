@@ -7,7 +7,7 @@ _Biological problems addressed by your group that use morphological profiling an
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-We use CellProfiler to segment cells and extract features. For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1371/journal.pone.0131370) correct intensity values across each field of view to handle uneven illumination. 
+We use CellProfiler to segment cells and extract features. For handling illumination artifacts, we use the approach described in [(Singh 2014)](http://dx.doi.org/10.1111/jmi.12178) correct intensity values across each field of view to handle uneven illumination. 
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
@@ -65,5 +65,6 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 * [Gustafsdottir 2013] Gustafsdottir, S. M. et al. [Multiplex cytological profiling assay to measure diverse cellular states.](http://dx.doi.org/10.1371/journal.pone.0080999) PLoS One 8, e80999 (2013).
 * [Huber 2002] Huber, W., von Heydebreck, A., Sültmann, H., Poustka, A. & Vingron, M. [Variance stabilization applied to microarray data calibration and to the quantification of differential expression](http://dx.doi.org/10.1093/bioinformatics/18.suppl_1.S96). Bioinformatics 18, S96–S104 (2002).
 * [Singh 2015] Singh, S. et al. [Morphological Profiles of RNAi-Induced Gene Knockdown Are Highly Reproducible but Dominated by Seed Effects.](http://dx.doi.org/10.1371/journal.pone.0131370) PLoS One 10, e0131370 (2015).
+* [Singh 2014] Singh S, Bray M-A, Jones TR, Carpenter AE. [Pipeline for illumination correction of images for high-throughput microscopy.](http://dx.doi.org/10.1111/jmi.12178) J Microsc. 2014;256: 231–236.
 * [Wawer 2014] Wawer, M. J. et al. [Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.](http://dx.doi.org/10.1073/pnas.1410933111) Proc. Natl. Acad. Sci. U. S. A. 111, 10911–10916 (2014).
 

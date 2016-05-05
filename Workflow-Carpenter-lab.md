@@ -1,8 +1,8 @@
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-- Biological problems: Identifying mechanism-of-action of compounds, identifying targets, grouping disease-associated alleles, functional annotation of genes. 
-- Types of perturbations: Compounds, knockdown using RNAi reagents,  overexpression using ORF constructs, disease.
+- Biological problems: Identifying mechanism-of-action of compounds based on similarity, enriching chemical libraries by maximizing dissimilarity, identifying compounds with similar phenotypic impact but different structures (lead-hopping), identifying drug targets by similarity-matching gene and compound profiles, grouping disease-associated alleles, functional annotation of genes based on similarity, identifying signatures associated with disease. 
+- Types of perturbations: Compounds, knockdown using RNAi reagents (soon, CRISPR), overexpression using ORF constructs, patient cells.
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

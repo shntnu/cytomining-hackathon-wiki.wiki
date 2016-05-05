@@ -53,6 +53,8 @@ _Aggregate single-cell data from each well to create a per-well morphological pr
 
 - In [(Ljosa 2013)](http://dx.doi.org/10.1177/1087057113503553) compared different approaches of creating profiles from single-cell data, and found that  relatively simple methods – that of aggregating per-cell values using mean or median - performed similar to or better than methods that used more sophisticated methods of modeling single cell data to create profiles. From (Ljosa 2013): "Several profiling methods have been proposed, but little is known about their comparative performance, impeding the wider adoption and further development of image-based profiling. We compared these methods by applying them to a widely applicable assay of cultured cells and measuring the ability of each method to predict the MOA of a compendium of drugs. A very simple method that is based on population means performed as well as methods designed to take advantage of the measurements of individual cells. This is surprising because many treatments induced a heterogeneous phenotypic response across the cell population in each sample. Another simple method, which performs factor analysis on the cellular measurements before averaging them, provided substantial improvement and was able to predict MOA correctly for 94% of the treatments in our ground-truth set."
 
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/ljosa2013_figure_s4.png" width="400">
+
 - We are actively working on alternate methods for creating profiles.
 
 ## Measure similarity between profiles

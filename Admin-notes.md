@@ -2,10 +2,10 @@
 
 ### Plan
 
--Alison will arrive at 7:00AM on Wednesday 
--Tanya (BITS) will help calibrate at 7:45AM
--email help@broadinstitute.org with any questions
--Alison will go to BITS desk if any tech problems arise
+- Alison will arrive at 7:00AM on Wednesday 
+- Tanya (BITS) will help calibrate at 7:45AM
+- email help@broadinstitute.org with any questions
+- Alison will go to BITS desk if any tech problems arise
 
 ### 3-screen setup
 

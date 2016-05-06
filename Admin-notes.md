@@ -1,4 +1,6 @@
-## 3 Screen Setup
+## Yellowstone Conference room
+
+### 3-screen setup
 
 - Tap the main touch panel to activate it
 - Hold the upper left corner of the screen for 10 seconds

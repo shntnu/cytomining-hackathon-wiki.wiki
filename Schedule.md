@@ -33,7 +33,7 @@
 | 09:20 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 
-| 18:00         | Dinner at [The Similians](http://www.thesimilans.com/) | - |
+| 18:00         | Dinner at [The Similians](http://www.thesimilans.com/) | All participants | 
 
 --- 
 

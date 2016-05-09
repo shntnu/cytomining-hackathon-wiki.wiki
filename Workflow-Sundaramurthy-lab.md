@@ -2,12 +2,7 @@
 
 ## Biological motivations
 
-We at the bug lab in NCBS are interested in understanding host pathogen interactions and developing new tools to understand the fundamentals. We are a group of 13 people working on different projects. 
-
-* The projects are broadly divided into 3 categories. First being the malaria group that aims to develop the in vitro liver stage model of plasmodium infection to further the understanding of plasmodium pathogenesis and have an assay for the drug screening.
-People are also involved in understanding the role of hepatic polarity in the pathogenesis of the parasite. 
-* Another group of people are working to understand the tuberculosis pathogenesis and its exploitation of the host trafficking pathways of endocytosis and autophagy. They induce and track the pathways and notice how infection has changed, and vice versa. 
-* And there is another group of people who do quantitative image analysis optimizing segmentation, writing macros for 3D segmentation, developing new data analysis techniques and presenting new ways to look at the data.
+We at the bug lab are a group of 13 people in NCBS are interested in understanding host pathogen interactions and aim to use morphological profiling to understand principles in that interface.
 
 [Lab Interests](https://github.com/Harmanjit/vslab_workflow/blob/master/labinterests.png)
 

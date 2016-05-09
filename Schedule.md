@@ -2,7 +2,7 @@
 
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
-| 13:30 - 15:30 | Meet at [Park Street](https://www.google.com/maps/place/Park+Street/@42.3563517,-71.0973539,13z/data=!4m16!1m10!4m9!1m0!1m6!1m2!1s0x89e3709cc8b25639:0x5adac15a7e76dde7!2sPark+Street,+Tremont+St+%26+Park+Street+%26+Winter+Street,+Boston,+MA+02108!2m2!1d-71.0623345!2d42.356357!3e1!3m4!1s0x89e3709cc8b25639:0x5adac15a7e76dde7!8m2!3d42.356357!4d-71.0623345) Red line station for a walking tour of Boston | All invited, RSVP to imagingadmin@broadinstitute.org |
+| 13:30 - 15:30 | Meet at [Park Street](https://www.google.com/maps/place/Park+Street/@42.3563517,-71.0973539,13z/data=!4m16!1m10!4m9!1m0!1m6!1m2!1s0x89e3709cc8b25639:0x5adac15a7e76dde7!2sPark+Street,+Tremont+St+%26+Park+Street+%26+Winter+Street,+Boston,+MA+02108!2m2!1d-71.0623345!2d42.356357!3e1!3m4!1s0x89e3709cc8b25639:0x5adac15a7e76dde7!8m2!3d42.356357!4d-71.0623345) Red line station | All invited, RSVP to imagingadmin@broadinstitute.org |
 | 18:00 -  | Dinner TBD | All invited, RSVP to imagingadmin@broadinstitute.org |
 
 ## Wed May 11, 2016
@@ -28,7 +28,7 @@
 
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
-| 09:00 - 09:20 | Guest lecture | Karthik Shekhar | 
+| 09:00 - 09:20 | Breakfast and Guest lecture | Karthik Shekhar | 
 | 09:20 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 

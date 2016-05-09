@@ -14,7 +14,7 @@ To detect debris and out-of-focus images, we find outliers in the ImageQuality m
 - PowerLogLogSlope [\[1\]](http://jbx.sagepub.com/content/17/2/266) (DAPI/Hoechst channel), remove images > 3rd quartile + 1.5 * IQR.
 - Hampel outlier test on all ImageQuality metrics. Remove images that are outliers in a large proportion of metrics.
 
-![outliers_density](https://github.com/Swarchal/misc/blob/master/images/outliers_density.png?raw=true)
+<img src="https://github.com/Swarchal/misc/blob/master/images/outliers_density.png?raw=true" width="600">
 
 - Remove images with none of very few cells.
 
@@ -38,7 +38,7 @@ We visualise plate maps as a heatmap by cell count and first principal component
 
 Here's an example of a systematic effect when our liquid handling system restarted halfway through a plate and aliquoted half the wells with 2x the staining solution (plate 3322).
 
-![systematic_platemap](https://github.com/Swarchal/misc/blob/master/images/platemap_systematic.png?raw=true)
+<img src="https://github.com/Swarchal/misc/blob/master/images/platemap_systematic.png?raw=true" width="600">
 
 ## Select features / reduce dimensionality
 
@@ -60,15 +60,15 @@ We aggregate each feature by the median for that well.
 
 We often screen across multiple concentrations, especially with smaller compound library or secondary screens when following up hits. For this we have tried concatenating the concentration data to create a _f_*_t_ length compound vector, where _f_ is the number of features and _t_ is the number of titrations.
 
-![concentration_vector1](https://github.com/Swarchal/misc/blob/master/images/profiles_concentration.png?raw=true)
+<img src="https://github.com/Swarchal/misc/blob/master/images/profiles_concentration.png?raw=true" width="350">
 
-![concentration_vector2](https://github.com/Swarchal/misc/blob/master/images/profiles_concentration2.png?raw=true)
+<img src="https://github.com/Swarchal/misc/blob/master/images/profiles_concentration2.png?raw=true" width="600">
 
 ## Measure similarity between profiles
 
 Typically Manhattan distance (l1 norm) or Spearman correlation between profiles.
 
-![compound_comparison](https://github.com/Swarchal/misc/blob/master/images/profiles_concentration3.png?raw=true)
+<img src="https://github.com/Swarchal/misc/blob/master/images/profiles_concentration3.png?raw=true" width="600">
 
 ## Downstream analysis / visualization
 

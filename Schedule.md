@@ -23,6 +23,7 @@
 | 15:00 - 15:15 | Break | - |
 | 15:15 - 15:30 | Guest lecture | Noam Shoresh | 
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
+| 18:00 -       | Dinner at [Area Four](http://areafour.com/)|
 
 ## Thu May 12, 2016
 

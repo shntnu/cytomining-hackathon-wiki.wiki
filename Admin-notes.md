@@ -16,3 +16,9 @@
 - Go back to main touch panel and tap the left corner of the screen
 - Select “Conducted A Presentation” and select the “Advanced Menu”
 - Drag icon representing your chosen source to all 3 projectors and lectern monitor
+
+
+## Guest lectures
+
+- **Karthik Shekhar** is a postdoctoral associate with Aviv Regev. He graduated in 2015 with a PhD chemical engineering in MIT. He is interesting in understanding the cellular organization, dynamics and development of complex tissues using single-cell approaches. 
+

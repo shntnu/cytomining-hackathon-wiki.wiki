@@ -1,1 +1,12 @@
 _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group for proteomics data analysis, which admittedly will be different from what we do in morphological profiling. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
+
+LINCS espouses the concept of making different data levels available for public use.  Different data levels correspond different steps along our processing workflow.  The LINCS PCCSE levels are defined as follows:
+
+- Level 0 - Raw Mass Spectrometry Data - will be available through a chorusproject.org repository in the future
+- Level 1 - Probe Reads - Curated Skyline documents; available on this website, including metadata
+- Level 2 - Raw Numerical Data - Matrix data of extracted signal ratios of endogenous probes vs. internal standards; available on this website, including metadata
+- Level 3 - Normalized and QC'ed Numerical Data - Matrix data derived from Level 2 after automated processing and normalization; available on this website, including metadata
+
+
+
+![](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/LINCS-data-workflow_v2_whitebkg.png)

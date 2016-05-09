@@ -2,6 +2,7 @@ _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morpholo
 
 ## Biological motivations
 Source:https://panoramaweb.org/labkey/project/LINCS/begin.view
+
 Our center makes systematic perturbations (drug treatments, gene disruption/editing, and directed differentiation) in a variety of biological models including cancer and neurodevelopment. We read out molecular changes in the cells in the spaces of phosphosignaling (P100) and histone modification (GCP). In collaboration with the LINCS Center for Transcriptomics, we also read out changes in transcription using their L1000 assay. Look here for more information about our center or download our poster here.
 
 ![](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/DGC_paradigm_simplified.png)

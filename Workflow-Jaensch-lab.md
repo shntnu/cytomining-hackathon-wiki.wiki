@@ -10,12 +10,10 @@ Types of perturbations: Small molecules, some projects +/- infectious pathogens;
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-(How we do it)
-
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-(How we do it)
+
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._

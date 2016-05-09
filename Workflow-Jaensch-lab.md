@@ -5,7 +5,7 @@ _Biological problems addressed by your group that use morphological profiling an
 
 Focusing on profiling of small molecules to predict target(s)/mechanism-of-action, identifying off-target/toxicity effects, identifying compounds with similar phenotypic effect but different chemical structure (scaffold-hoping), enriching hit sets from HTS campaigns and characterizing compound library composition (how different is this library to what we already have?).
 
-Types of perturbations: Small molecules, to muss lesser extend RNAi; CRISPR experiments planned. Mostly in human cell lines, some experiments in primary patient cells.
+Types of perturbations: Small molecules, some projects +/- infectious pathogens; to muss lesser extend RNAi; CRISPR experiments planned. Mostly in human cell lines, some experiments in primary patient cells.
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

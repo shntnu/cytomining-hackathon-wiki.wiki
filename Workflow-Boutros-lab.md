@@ -1,39 +1,36 @@
-_**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
-
+**Boutros lab workflow**
 ## Biological motivations
-_Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
+In our lab we are broadly interested in various aspects of signaling and functional genomics centered mostly around colorectal cancer. Therin, we develop and apply high-throughput methods of gene perturbations in order to study for example the dynamic properties of genetic interactions, resistance mechanisms and cancer vulnerabilities. To this end, we perform arrayed high-content RNAi or drug screens in Drosophila and human cells with various phenotypic readouts, e.g. fluorescent reporters, high-content imaging, luciferase reporter assays.
+
+More details can be found on www.boutroslab.org
 
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-(How we do it)
+In our arrayed screens we stain with three channels and image 20x tiles/well on an incell2200 analyzer (GE). Acquired images (16-bit, greyscale, 2024x2024 px) are directly piped via glassfiber onto a servercluster, which inline performs all processing steps using the R/Bioconductor packages EBImage, CRimage and FNN. The feature extraction follows a pipeline, roughly adapted from Horn et al. and Fischer et al.. There images are read in, log transformen, normalized and gaussian blurred. From the smoothened images binary maskes are extracted giving nuclear and cell body outline. Objects are expanded from the nuclear outlines in to the cell body mask. Shape features are extracted for each cellular compartement on the outlines, while texture and intensity features are extracted from the raw/untouched images of the corresponding channel.
+
+Single cell data are stored for each feature in each well.
 
 ## Image quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-(How we do it)
+Extra, boolean features demarking artifact prone images are added to the feature vector. Segementation errors on single cells are excluded by summarizing the feature vectors per well using the mean, trimmend by the 5% quantile along all cell of a well. All fields per well contribute equally to the feature vector for that well, assuming that the show similar numbers of cells.
 
-## Data cleaning
-_Filter out or impute missing values in the data matrix._
-
-(How we do it)
 
 ## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
-(How we do it)
+Features are normalized according to either the per-plate B-Score approach, if wells contain randomized perturbations, or on the basis of the distribution of the negaitve controls per plate.
 
 ## Transform features 
-_Transform features as appropriate, e.g. log transform._
 
-(How we do it)
+Features are transformed on to a logarithmic scale using the generalized logarithm as outlined in Huber et al. Fischer et al. and scaled using a Z-Score like scaling on the basis of the overall distribution of the entire dataset.
 
 ## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
 
-(How we do it)
+Plate effects, such as resulting from cell seeding errors should have been taken care of by the per plate normalization to its negative controls.
+
+## Data cleaning
+
+In out latest project we flagged plates which show pearson correlation of replicates smalleer than 0.6 and/or a Z'-factor smaller than 0.3 between positive and negative controls. Fallging was performed by setting their entire datavector NA.
 
 ## Select features / reduce dimensionality
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_

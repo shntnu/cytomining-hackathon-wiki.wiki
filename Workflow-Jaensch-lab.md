@@ -10,10 +10,17 @@ Types of perturbations: Small molecules, some projects +/- infectious pathogens;
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
+Acapella/Columbus (PerkinElmer) and CellProfiler.
+
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
+We upload all data (well-level data, single-cell data and montages of raw images and segmentation outlines) to Phaedra.
+
 ![](https://github.com/SteffenJaensch/hello-world/blob/master/phaedra.png)
+
+In Phaedra, heat maps, scatter plots and image views are linked with each other and help to efficiently identify and reject wells with technical artifacts. Wells can be sorted by (QC-)features.  
+
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._

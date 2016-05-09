@@ -17,7 +17,7 @@
 | 11:30         | Lunch is served | - |
 | 11:30 - 11:45 | Guest lecture | Paul Clemons |
 | 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
-| 12:10 - 12:30 | Guest lecture | Jake Jaffe |
+| 12:10 - 12:25 | Guest lecture | Jake Jaffe |
 | 13:00 - 13:30 | Break | - |
 | 13:30 - 15:00 | Overviews of typical profiling workflow | Second batch of participants |
 | 15:00 - 15:15 | Break | - |

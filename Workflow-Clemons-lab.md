@@ -3,5 +3,5 @@
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
-
+Biological problems: selection of performance-diverse libraries, compound mechanism-of-action studies, identifying compounds with similar phenotypic impact but different structures (lead-hopping).
+Types of perturbations: Compounds, patient cells.

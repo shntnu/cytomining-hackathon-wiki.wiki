@@ -18,9 +18,9 @@
 | 11:30 - 11:45 | Guest lecture | Paul Clemons |
 | 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
 | 12:10 - 12:25 | Guest lecture | Jake Jaffe |
-| 13:00 - 13:30 | Break | - |
-| 13:30 - 15:00 | Overviews of typical profiling workflow | Second batch of participants |
-| 15:00 - 15:15 | Break | - |
+| 12:25 - 13:00 | Break | - |
+| 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |
+| 14:30 - 15:15 | Hack! (Plan TBD) | All participants | 
 | 15:15 - 15:30 | Guest lecture | Noam Shoresh | 
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
 | 18:00 -       | Dinner at [Area Four](http://areafour.com/)|

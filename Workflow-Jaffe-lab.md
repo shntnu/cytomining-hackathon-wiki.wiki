@@ -1,5 +1,7 @@
 _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group for proteomics data analysis, which admittedly will be different from what we do in morphological profiling. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
 
+From: https://panoramaweb.org/labkey/project/LINCS/begin.view
+
 LINCS espouses the concept of making different data levels available for public use.  Different data levels correspond different steps along our processing workflow.  The LINCS PCCSE levels are defined as follows:
 
 - Level 0 - Raw Mass Spectrometry Data - will be available through a chorusproject.org repository in the future

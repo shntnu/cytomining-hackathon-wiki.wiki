@@ -13,7 +13,7 @@ Single cell data are stored for each feature in each well.
 
 ## Image quality control
 
-Extra, boolean features demarking artifact prone images are added to the feature vector. Segementation errors on single cells are excluded by summarizing the feature vectors per well using the mean, trimmend by the 5% quantile along all cell of a well. All fields per well contribute equally to the feature vector for that well, assuming that the show similar numbers of cells.
+Extra, boolean features demarking artifact prone images are added to the feature vector. Segmentation errors on single cells are excluded by summarizing the feature vectors per well using the mean, trimmend by the 5% quantile along all cell of a well. All fields per well contribute equally to the feature vector for that well, assuming that the show similar numbers of cells.
 
 
 ## Normalize features
@@ -33,26 +33,25 @@ Plate effects, such as resulting from cell seeding errors should have been taken
 In out latest project we flagged plates which show pearson correlation of replicates smalleer than 0.6 and/or a Z'-factor smaller than 0.3 between positive and negative controls. Fallging was performed by setting their entire datavector NA.
 
 ## Select features / reduce dimensionality
-_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
-(How we do it)
-
+Features are selected on a case to case basis accoriding to reproducibility and information content. We try to take care to exclude biologically informative or redundant features while ensuring reproducible measurements and maintain single observations, where globally reduntant features diverge. This way we aim to obtain a most diverse and complete featurevector giving relevant information on every phenotype.
+ 
 ## Create per-well profiles 
-_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-(How we do it)
+Per well profiles are obtained by summarizing the feature vectors of each cell in every field of view belonging to the same well under the trimmed mean.
 
 ## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
-(How we do it)
+Depending on the resulting set of features (more or less redundant or strong) the metric should be chosen. While pearson correlation and euclidean distance are rather prone to follow covariate or very "information rich" features. Spearman correlation or mahalanobis distance could work less biased.
 
 ## Downstream analysis / visualization
-_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
+
+Or latest approaches center around the idea of interactivity. Since every person has a different approach to understanding complex data, we believe that interactive analysis tools (e.g. R/shiny) offer a very intuitive and easy to grasp enty-point. From these vizualizations (networks, interactive heatmaps or scatters) one can derive conclusions and ready to print-graphs and plots for paper or publication layout. With this we try to escape the haiball trap, where the biggest problem is their non-usefulness, once printed.
 
 ---
 
 ## References
-* Ref 1
-* Ref 2
-* ...
+* Fischer et al. 2015. Elife
+* Boutros et al. 2015. Cell
+* Laufer et al. 2013. Nat. methods
+* Horn et al. 2011. Nat. methods

@@ -3,7 +3,9 @@ _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morpholo
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
+1. Analysis of the uptake of (fluorescent) nanoparticles by cells
+2. The determination of cell cycle control mechanism in fission yeast
+3. Study of 
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

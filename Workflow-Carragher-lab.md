@@ -36,7 +36,7 @@ We use a robust z-score to scale and center the values per feature.
 
 We visualise plate maps as a heatmap by cell count and first principal component to detect systematic effects. Plates are removed if systematic effects are observed. Unfortunately we use plate layouts that prevent the use of a median polish.
 
-Here's an example of a systematic effect when our liquid handling system restarted halfway through a plate and aliquoted half the wells with 2x the staining solution.
+Here's an example of a systematic effect when our liquid handling system restarted halfway through a plate and aliquoted half the wells with 2x the staining solution (plate 3322).
 
 ![systematic_platemap](https://github.com/Swarchal/misc/blob/master/images/platemap_systematic.png?raw=true)
 
@@ -58,7 +58,7 @@ Here's an example of a systematic effect when our liquid handling system restart
 
 We aggregate each feature by the median for that well.
 
-We often screen across multiple concentrations, especially with smaller compound library or secondary screens when following up hits. For this we have tried concatenating the concentration data to create a f*t length compound vector, where f is the number of features and t is the number of titrations.
+We often screen across multiple concentrations, especially with smaller compound library or secondary screens when following up hits. For this we have tried concatenating the concentration data to create a _f_*_t_ length compound vector, where _f_ is the number of features and _t_ is the number of titrations.
 
 ![concentration_vector1](https://github.com/Swarchal/misc/blob/master/images/profiles_concentration.png?raw=true)
 

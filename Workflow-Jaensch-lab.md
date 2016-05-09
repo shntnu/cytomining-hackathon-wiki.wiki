@@ -19,7 +19,7 @@ We upload all data (well-level data, single-cell data and montages of raw images
 
 ![](https://github.com/SteffenJaensch/hello-world/blob/master/phaedra.png)
 
-In Phaedra, heat maps, scatter plots and image views are linked with each other and help to efficiently identify and reject wells with technical artifacts by manual inspection. Wells can be sorted across plates by (QC-)features. Training sets for supervised machine learning can be assembled interactively by placing wells or single cells in 'silos' and Knime workflows can be executed directly in Phaedra.  
+In Phaedra, heat maps, scatter plots and image views are linked with each other and help to efficiently identify and reject wells with technical artifacts by manual inspection. Wells can be sorted across plates by (QC-)features to narrow down the set of images that are likely to have artifacts. Training sets for supervised machine learning can be assembled interactively by placing wells or single cells in 'silos' and Knime workflows can be executed directly in Phaedra.  
 
 
 ## Data cleaning

@@ -13,7 +13,7 @@ _Use image analysis software to extract features from images. This results in a 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-
+![](https://github.com/SteffenJaensch/hello-world/blob/master/phaedra.png)
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._

@@ -30,7 +30,7 @@
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
 | 08:45 - 09:00 | Breakfast is served | - | 
-| 09:00 - 09:20 | Guest lecture - Cajal revisited : Mapping molecular expression to morphology in the mouse retina| Karthik Shekhar  | 
+| 09:00 - 09:20 | Cajal revisited : Mapping molecular expression to morphology in the mouse retina| Karthik Shekhar (guest speaker) | 
 | 09:20 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 

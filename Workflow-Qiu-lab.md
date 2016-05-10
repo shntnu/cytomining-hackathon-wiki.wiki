@@ -16,7 +16,6 @@ We have developed the SPADE algorithm for uncovering the underlying cellular hie
 * Input to SPADE is single-cell data matrices for multiple biological samples. Each sample/matrix can be viewed as a point cloud living in a high-dimensional space. The point clouds corresponding to two different samples can be very similar or very different from each other.  
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135464/693eb7ea-1644-11e6-9929-8663bacf137b.png" width="400">
 * SPADE first performs density-dependent downsampling and concatenate the samples. This process creates a "union" sample that correspond to the union of all individual point clouds in this dataset. 
-
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135586/f1e9273c-1645-11e6-9875-608eac9e747d.png" width="170">
 
  

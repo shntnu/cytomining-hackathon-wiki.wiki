@@ -17,9 +17,9 @@ CMap uses the L1000 assay to measure a reduced representation of the transcripto
 
 * Level 3 - (QNORM + INF) Gene expression profiles of both directly measured landmark transcripts plus imputed genes. Normalized using invariant set scaling followed by quantile normalization
 
-* Level 4 - (ZSPC) Differential expression computed by robust z-scores for each profile relative to population control
+* Level 4 - (SIG) Differential expression computed by robust z-scores for each profile relative to population control
 
-* Level 5 - (SIG) Level 4 replicates are aggregated into signatures
+* Level 5 - (CGS) Individual level 4 profiles are combined into consensus/aggregated signatures. This typically includes replicates experiments and combining multiple shRNAs with different seed sequences targeting the same gene into a gene-level signature.
 
 
 ## Select features / reduce dimensionality

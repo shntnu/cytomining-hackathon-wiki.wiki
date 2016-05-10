@@ -4,10 +4,10 @@ _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morpholo
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
 From Huber Group website: 
-_interests include "High-throughput multidimensional phenotyping: mapping gene-gene and gene-drug interactions through computational image analysis of cell and tissue microscopy, machine learning and mathematical modelling."_
-Types of perturbations uses in previous experiments we have analyzed include 
+Interests include _"High-throughput multidimensional phenotyping: mapping gene-gene and gene-drug interactions through computational image analysis of cell and tissue microscopy, machine learning and mathematical modelling."_
+Types of perturbations used in previous experiments we have analyzed include 
 - double knockdown RNAi
-- drug screening on primary tumour samples
+- drug screening on primary tumor samples
 - screening of yeast gene deletion libraries
 
 ## Image analysis and feature extraction

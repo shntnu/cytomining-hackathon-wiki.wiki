@@ -1,6 +1,6 @@
 ## Biological motivations
 
-The Connectivity Map (CMap, Subramanian Lab) is a collection of genome-wide transcriptional expression profiles from cultured human cells treated with various perturbagens and pattern-matching algorithms that together enable the discovery of functional connections between drugs, genes and diseases through the transitory feature of common gene-expression changes.
+The [Connectivity Map](https://clue.io/) (CMap) is a resource that uses gene expression signatures to probe relationships between diseases, cell physiology, and therapeutics. The patterns of gene expression (a "signature") that arise from a disease, genetic perturbation (knockdown or overexpression of a gene) or treatment with a small molecule compound are compared for similarity to all perturbational signatures in the database. Perturbagens that give rise to highly similar (or opposing) expression signatures are "connected" and thus may have related effects on the cell. Our goal is to use these connections to uncover novel treatments for a variety of diseases, including cancers, neurological diseases, and infectious diseases.
 
 Types of perturbations: Compounds, knockdown using RNAi reagents, knockout with CRISPR, overexpression using ORF constructs
 

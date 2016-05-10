@@ -1,15 +1,9 @@
-_italic_
-**bold**
-##Header
-[[link|linking folder]]
+
 ##cBITE
 Research in cBITE is dedicated to understanding and applying basic cell biological principles in the field of biomedical engineering. The research program is characterized by a holistic approach to both discovery and application, aiming at combining high throughput technologies, computational modeling and experimental cell biology to streamline the wealth of biological knowledge to real clinical applications. 
 ## Biological motivations
 **Types of perturbations:** The TopoChip, a micro topography screening platform, enables the assessment of cell response to 2176 unique topographies in a single high-throughput screen. The topographical features were randomly selected from an in silico library of more than 150 million of topographies, which were designed from algorithm that synthesized patterns based on simple geometric elements –  circles, triangles and rectangles (Unadkat et al, 2011).
 ** Biological problems:** Topographical cues, have been repeatedly shown to dramatically influence cell behavior and phenotype. We perform high throughput screening to evaluate cellular response, cell morphology and the expression of phenotypic markers in response to topography. Systematically characterize the diversity of phenotypes, specifically, cell shape phenotypes that can be induced by topography .
-
-<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/jmi12178-fig-0002.png" width="400">
-
  
 ## Image analysis and feature extraction
 We use Matlab for images correction, for cell segmentation, for features extraction we are employing CellProfiler.

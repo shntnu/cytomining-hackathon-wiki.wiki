@@ -4,9 +4,8 @@ In our group, we are interested in developing computational methods for analysis
 
 
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
+We do not have experience in dealing with images. We have been relying on our collaborators to perform image segmentation and feature extraction. We have looked at cell*feature data matrices derived by CellProfiler and ImageStream software. 
 
-(How we do it)
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._

@@ -23,7 +23,8 @@
 | 12:25 - 13:00 | Break | - |
 | 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |
 | 14:30 - 15:15 | Hack! (Plan TBD) | All participants | 
-| 15:15 - 15:30 | Some thoughts about visualizing high throughput imaging data | Noam Shoresh (guest speaker) | 
+| 15:15 - 15:30 | Some thoughts about visualizing high- |  Noam Shoresh (guest speaker) |
+                | throughput imaging data               | |
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
 | 18:00 -       | Dinner at [Area Four](http://areafour.com/)| All participants | 
 
@@ -32,7 +33,8 @@
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
 | 08:00 - 08:45 | Breakfast at Clover | - | 
-| 09:15 - 09:35 | Cajal revisited : Mapping molecular expression to morphology in the mouse retina| Karthik Shekhar (guest speaker) | 
+| 09:15 - 09:35 | Cajal revisited : Mapping molecular expression | Karthik Shekhar (guest speaker) | 
+|               | to morphology in the mouse retina|  | 
 | 09:35 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 

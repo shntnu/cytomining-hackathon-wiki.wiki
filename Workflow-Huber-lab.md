@@ -69,7 +69,7 @@ The type of downstream analysis is highly dependent on the biological question a
 ---
 
 ## References
-* Florian Fuchs, Gregoire pau, Dominique Kranz, Oleg Skylar, Christoph Budjan, Sandra Steinbrink, Thomas Horn, Algelika Pedal, Wolfgang Huber, and Michael Boutros, "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging", Molecular Systems Biology, 6(370), 2010.
+* Florian Fuchs, Gregoire Pau, Dominique Kranz, Oleg Skylar, Christoph Budjan, Sandra Steinbrink, Thomas Horn, Algelika Pedal, Wolfgang Huber, and Michael Boutros, "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging", Molecular Systems Biology, 6(370), 2010.
 * Wolfgang Huber, Anja von Heydebreck, Holger Sueltmann, Annemarie Poustka, and Martin Vingron, "Parameter estimation for the calibration and variance stabilization of microarray data", Statistical Applications in Genetics and Molecular Biology, 2(1), 2003.
 * Bernd Fischer, Thomas Sandmann, Thomas Horn, Maximilian Billmann, Varun Chaudhary, Wolfgang Huber, and Michael Boutros, "A map of directional genetic interactions in a metazoan cell", eLife, 4, 2015.
 * Christina Laufer, Bernd Fischer, Maximilian Billmann, Wolfgang Huber, and Michael Boutros, "Mapping genetic interactions in human cancer cells with RNAi and multiparametric phenotyping", Nature Methods, 10(5), 2013.

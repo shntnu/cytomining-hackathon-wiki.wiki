@@ -17,9 +17,9 @@
 | 09:45 - 11:15 | Overviews of typical profiling workflow | First batch of participants |
 | 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
-| 11:30 - 11:45 | Introduction to small-molecule profiling | Paul Clemons (guest speaker) |
-| 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
-| 12:10 - 12:25 | Proteomic Connectivity Maps | Jake Jaffe (guest speaker) |
+| 11:30 - 11:45 | Introduction to small-molecule profiling | [Paul Clemons](https://www.broadinstitute.org/scientific-community/science/programs/csoft/chemical-biology/paul-clemons) (guest speaker) |
+| 11:50 - 12:05 | Guest lecture | [Rajiv Narayan]() (guest speaker) |
+| 12:10 - 12:25 | Proteomic Connectivity Maps | [Jake Jaffe](http://www.broadinstitute.org/~jjaffe/) (guest speaker) |
 | 12:25 - 13:00 | Break | - |
 | 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |
 | 14:30 - 15:15 | Hack! (Plan TBD) | All participants | 
@@ -51,4 +51,3 @@
  - Presentation not required if the workflow or algorithms need to remain confidential/proprietary
 
 --- 
-

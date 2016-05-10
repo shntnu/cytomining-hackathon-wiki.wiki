@@ -64,6 +64,13 @@ Prior to shape clustering data transformations, notably PCA and/or binning, are 
 3. Clustering is performed on the pooled sample (Model selection is necessary here for unsupervised)
 4. The transformation matrix and clustering parameters are applied to single cell populations from each well.
 
+An visual example of this from (Sailem, 2014)
+
+![](http://d1vxjz7tv4clwa.cloudfront.net/content/royopenbio/4/1/130132/F2.large.jpg)
+
+Figure 2.
+Single-cell clustering. (a) Average silhouette value for different numbers of clusters using Gaussian mixture modelling (GMM) and hierarchical clustering. Higher averages represent better cluster quality, and the best clustering for this dataset was reached when cells were grouped into seven clusters using hierarchical clustering. (b) Silhouette values of single cells for the best model. (c) Silhouette values of single cells for the best model after correction using KNN. (d) Single-cell data for all TCs are projected in the first three PCs and coloured based on the single-cell hierarchical clustering results, where clusters are denoted by shapes 1–7. Next to each shape cluster is a representative cell shape from that cluster. (e) Qualitative interpretation of PC space.
+
 I have found the quality of a workflow can be assessed using cost functions, which seek to minimise distance measures between feature vectors and maximise the distance between feature vectors of different conditions e.g. Davies Bouldin Index (Cooper 2015).
 
 Those scoring highest with such measures led to feature space’s which best separated positive from negative controls, as well as giving results which agreed best with visual inspection of images.
@@ -103,7 +110,6 @@ Sailem, Heba, et al. "Cross-talk between Rho and Rac GTPases drives deterministi
 Sero, Julia E., et al. "Cell shape and the microenvironment regulate nuclear translocation of NF‐κB in breast epithelial and tumor cells." Molecular systems biology 11.3 (2015): 790.
 
 Yin, Zheng, et al. "A screen for morphological complexity identifies regulators of switch-like transitions between discrete cell shapes." Nature cell biology 15.7 (2013): 860-871.
-
 
 
 

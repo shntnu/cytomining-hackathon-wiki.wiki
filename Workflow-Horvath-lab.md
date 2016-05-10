@@ -14,6 +14,8 @@ _Flag/remove images that are affected by technical artifacts or segmentation err
 
 (How we do it)
 
+## Phenotypic classification
+
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 

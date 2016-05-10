@@ -38,6 +38,7 @@ _Transform features as appropriate, e.g. log transform._
 
 Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. 5% quantile of the feature distribution, or more systematically using packages such as [vsn](http://bioconductor.org/packages/vsn/).
 
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/glogExample.png" width="400">
 
 ## Correct for systematic effects
 _Systematic noise such as plate effects need to handled._

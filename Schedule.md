@@ -17,7 +17,7 @@
 | 09:45 - 11:15 | Overviews of typical profiling workflow | First batch of participants |
 | 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
-| 11:30 - 11:45 | Guest lecture | Paul Clemons |
+| 11:30 - 11:45 | Introduction to small-molecule profiling | Paul Clemons (guest speaker) |
 | 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
 | 12:10 - 12:25 | Proteomic Connectivity Maps | Jake Jaffe (guest speaker) |
 | 12:25 - 13:00 | Break | - |

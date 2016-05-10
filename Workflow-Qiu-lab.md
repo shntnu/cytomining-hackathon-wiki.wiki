@@ -32,7 +32,7 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 ---
 
 ## References
-* Ref 1
-* Ref 2
-* [Ljosa 2013] Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. [Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment](http://dx.doi.org/10.1177/1087057113503553). J Biomol Screen. 2013;18: 1321–1329.
+* Qiu P, Simonds EF, Bendall SC, Gibbs KD Jr, Bruggner RV, Linderman MD, Sachs K, Nolan GP, Plevritis SK. Extracting a cellular hierarchy from high-dimensional cytometry data with SPADE. _Nature Biotechnology_, 2011 Oct 2;29(10):886-91. doi: 10.1038/nbt.1991.
+* Qiu P, Inferring phenotypic properties from single-cell characteristics. _PLoS One_. 2012;7(5):e37038. doi: 10.1371/journal.pone.0037038. Epub 2012 May 25.
+* Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment. _J Biomol Screen._ 2013;18: 1321–1329.
 

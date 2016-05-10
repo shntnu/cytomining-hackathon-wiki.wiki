@@ -3,15 +3,15 @@ Research in cBITE is dedicated to understanding and applying basic cell biologic
 ## Biological motivations
 **Types of perturbations:** The TopoChip, a micro topography screening platform, enables the assessment of cell response to 2176 unique topographies in a single high-throughput screen. The topographical features were randomly selected from an in silico library of more than 150 million of topographies, which were designed from algorithm that synthesized patterns based on simple geometric elements –  circles, triangles and rectangles (Unadkat et al, 2011).
 ** Biological problems:** Topographical cues, have been repeatedly shown to dramatically influence cell behavior and phenotype. We perform high throughput screening to evaluate cellular response, cell morphology and the expression of phenotypic markers in response to topography. Systematically characterize the diversity of phenotypes, specifically, cell shape phenotypes that can be induced by topography.
+
 ![](https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig1.PNG)
-
-
 
  
 ## Image analysis and feature extraction
 We use Matlab for images correction, for cell segmentation, for features extraction we are employing CellProfiler.
 After acquisition of separate image of single topounits with size of 300 x 300 mcm, 4356 in total, all images are merged together with following  flat-field correction and image normalization (contrast stretching), After that we estimate background and subtract it. 
 *.Background removal. Background is estimated and subtracted using a procedure based on work in [Levesque MP et al, 2008]. The algorithm starts with an estimate of the background b equal to the measured signals. Next, a circular disk filter is applied on the background to generate a blurred version. In places where the measured signal is significantly higher than the blurred background (i.e. s > (blur(b) + 2<p)), the background estimate b is replaced by the blurred background estimate blur(b). This is repeated several times in order to converge. Value (p was tuned by hand. This procedure has as advantage that it, besides the average background, also removes the background variations. Figure shows the estimated background. Performing the background correction in the first phase of the pipeline allows us also to account for varying backgrounds between individual microscope images (Marc Hulsman, et. al., 2015).
+![]( https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig1_2.PNG)
  
 a) Estimated background                                                         b) Background removed
 
@@ -25,6 +25,7 @@ Outlier detection based on single cells data:
 To find the most reproducible cell shape pattern across all replicas we have used following set of outlier detection steps: 
 *. For each topography, we see the distribution of cell counts across the repeats, then remove the replicates that have too few or too many cells, using 1.5 Interquartile range rule
 *. The next step is to remove bad segmentations, and this we do by finding cells that have too small or too large area or perimeter. Here the QC is done by considering the distribution of all cells within a given surface, that is, we consider all cells from all repeats and then do the filtering per cell. using 1.5 Interquartile range rule 
+![](https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig2.PNG)
 *. Following step was to remove objects that are likely artifacts. We do this by looking at the distribution of cells shapes in a multi dimensional shape space and then removing outliers using the robust Mahalanobis-based outlier detection. Selected features were choosen by filtering based on correlation. The idea of this outlier detection is to compute the mahalanobis-based for each point from the center, then remove outliers based on that distance.
 *. Final step was to consider all the repeats of a surface, then filter out repeats based on correlation of features between each other. 
 Outlier detection was applied iteratively per surface (up to 20 replicas per surface ~400 cells) 
@@ -52,13 +53,16 @@ Normally we took the mean of medians after all outlier detection steps, however 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 All topographies from the screen are ranked based on a certain feature, topographies can be compared based on their position in the rank. (Marc Hulsman, et. al., 2015). In addition  we also used unsupervised clustering based on cell shape features. 
+![]( https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig3.PNG)
 
  
 
 
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
-We are actively using machine learning  to find surface design parameters that affects cell fate. 
+We are actively using machine learning  to find surface design parameters that affect cell fate. 
+![]( https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig4.PNG)
+
   
 
 

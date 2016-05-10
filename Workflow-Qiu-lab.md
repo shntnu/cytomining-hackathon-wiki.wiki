@@ -8,10 +8,8 @@ We do not have experience in dealing with images. We have been relying on our co
 
 
 ## Select features / reduce dimensionality
-_Filter out or impute missing values in the data matrix._
-_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
-
-(How we do it)
+(1) Features from image-based data can be highly correlated. We typically perform agglomerative hierarchical clustering to cluster features into groups containing highly correlated features. After that, an average feature is created from each group, so that highly correlated/redundant features are collapsed.  
+(2) fda
 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._

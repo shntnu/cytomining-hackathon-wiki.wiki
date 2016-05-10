@@ -33,8 +33,8 @@
 | Time          | Description | Who    |
 | :-------------| :---------- | :----- |
 | 08:00 - 08:45 | Breakfast at Clover | - | 
-| 09:15 - 09:35 | Cajal revisited : Mapping molecular expression | Karthik Shekhar (guest speaker) | 
-|               | to morphology in the mouse retina|  | 
+| 09:15 - 09:35 | Cajal revisited : Mapping molecular | Karthik Shekhar (guest speaker) | 
+|               | expression to morphology in the mouse retina|  | 
 | 09:35 - 12:00 | Hack! (Plan TBD) | All participants | 
 | 12:00         | Lunch is served | - |
 | 15:15 - 17:00 | Hack! (Plan TBD) | All participants | 

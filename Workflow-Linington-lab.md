@@ -3,12 +3,13 @@ _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morpholo
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
+We are interested in using mammalian cytological profiling data to provide phenotypic descriptions of the effect of natural products and natural product extracts on cell development, and to use these results in conjunction with high-resolution metabolomics analysis to relate chemical and biological features for the de novo prediction of natural product modes of action directly from primary screening data. The objective is to move the natural products discovery model from  the existing 'grind and find' paradigm, where little is known about structure or function until late in the discovery model, to an ordered hypothesis-driven discovery platform. 
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-(How we do it)
+We currently use a suite of 5 stains (nuclear, tubulin, actin, DNA synthesis, mitosis) and the commercial MetaXpress software from Molecular Devices for segmentation, feature extract and cell-by-cell quantifiction. Export of raw per cell data is followed by 'his-diff' evaluation, which examines the distribution of feature values for the cell population vs. negative controls, and scores peak-to-peak differences in distribution maxima as either positive or negative values. Difference values are normalized to a -1 to +1 scale, and correlated using any of a number of standard correlation tools (e.g. Pearson).
+
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._

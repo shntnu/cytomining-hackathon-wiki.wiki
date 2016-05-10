@@ -7,32 +7,8 @@ In our group, we are interested in developing computational methods for analysis
 We do not have experience in dealing with images. We have been relying on our collaborators to perform image segmentation and feature extraction. We have looked at cell*feature data matrices derived by CellProfiler and ImageStream software. 
 
 
-## Image quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
-
-(How we do it)
-
-## Data cleaning
-_Filter out or impute missing values in the data matrix._
-
-(How we do it)
-
-## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
-
-(How we do it)
-
-## Transform features 
-_Transform features as appropriate, e.g. log transform._
-
-(How we do it)
-
-## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
-
-(How we do it)
-
 ## Select features / reduce dimensionality
+_Filter out or impute missing values in the data matrix._
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
 (How we do it)

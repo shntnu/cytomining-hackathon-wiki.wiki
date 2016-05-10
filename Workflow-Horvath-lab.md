@@ -1,9 +1,5 @@
-_**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
-
 ## Biological motivations
-_Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
-
-(What we do)
+The biological motivation for morphological profiling in Horvath group at the Institute for Molecular Medicine Finland (FIMM), University of Helsinki, and at the Hungarian Academy of Sciences is to screen drugs for patient-derived cells and find the most suitable drug or a combination of drugs for individual patient. The collection including over 500 approved and on-trial drugs have been tested for multiple different types of cancers for patient-derived cells and cell lines.
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

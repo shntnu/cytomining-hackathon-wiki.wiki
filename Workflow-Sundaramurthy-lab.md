@@ -4,7 +4,7 @@
 
 We at the bug lab are a group of 13 people in NCBS are interested in understanding host pathogen interactions and aim to use morphological profiling to understand principles in that interface.
 
-[Lab Interests](https://github.com/Harmanjit/vslab_workflow/blob/master/labinterests.png)
+![Lab Interests](https://github.com/Harmanjit/vslab_workflow/blob/master/labinterests.png)
 
 In our lab we use widefield, confocal, and EM microscopies. The images can be single slice images, Z-stacks, and high throughput. For image processing CellProfiler is the most common software but MotionTracking, FIJI are also regularly used. For data analysis we primarily use R and KNIME. 
 
@@ -15,7 +15,7 @@ In our lab we use widefield, confocal, and EM microscopies. The images can be si
 
 The primary software used for image analysis and segmentation of the fluorescent microscopy images is CellProfiler. 
 
-[Imaging](https://github.com/Harmanjit/vslab_workflow/blob/master/imaging.png)
+![Imaging](https://github.com/Harmanjit/vslab_workflow/blob/master/imaging.png)
 
 The image analysis pipeline typically involves the following steps:
 
@@ -61,7 +61,7 @@ MotionTracking, that is built on Pluk platform (http://pluk.mpi-cbg.de/projects/
 * Number of nuclei/cell must be 1.
 * Then we check that the cell filtering has removed roughly equal amounts of cells from each treatment conditions, else there might be an inherent bias in that well, which might or might not be a phenotype, and will need further scrutiny. 
 
-[Filtering](https://github.com/Harmanjit/vslab_workflow/blob/master/filtering.png)
+![Filtering](https://github.com/Harmanjit/vslab_workflow/blob/master/filtering.png)
 
 
 
@@ -79,7 +79,7 @@ $z\hbox{-score}_{\rm NC} = \frac{Value - Mean [Values_{\rm NC}]}{\sigma_{\rm NC}
 
 The per treatments Z score is shown in this plot and we can see that we get z-scores of > 2 in case of the Positive controls, and multiple negative controls occur in the narrow range. 
 
-[Z Scores](https://github.com/Harmanjit/vslab_workflow/blob/master/z_scoring.png)
+![Z Scores](https://github.com/Harmanjit/vslab_workflow/blob/master/z_scoring.png)
 
 
 
@@ -98,7 +98,7 @@ The density plots of all observations are made to identify the parent distributi
 When ever a high throughput experiment is conducted, there are redundant conditions typically negative controls that are spread all across the plate in both horizontal and vertical direction that is used to access if there are any systemic plate bias. 
 Plot plate layouts for different known features and visualize the well variability in the plate, if high throughput. We have rarely found a systemic bias in plates. 
 
-[Plate Layout](https://github.com/Harmanjit/vslab_workflow/blob/master/platemap.png)
+![Plate Layout](https://github.com/Harmanjit/vslab_workflow/blob/master/platemap.png)
 
 
 
@@ -128,13 +128,13 @@ Plot plate layouts for different known features and visualize the well variabili
 
 * The magnitude of phenotype is visualized in box plots, and density plots (or heat maps if conditions to be analyzed are a lot).
 
-[Box Plots](https://github.com/Harmanjit/vslab_workflow/blob/master/boxplots.png)
+![Box Plots](https://github.com/Harmanjit/vslab_workflow/blob/master/boxplots.png)
 
 * Similarity between profiles is measured using Pearson correlation coefficient
 * The quantitative significance between different conditions and control is done by tests of significance (mostly students T test, and Kolmogorov-Smirnov test). This step puts number to the significance that we already see in the box plots. Inferences of an increase or decrease are made from the box plots plotted previously.
 * Another way to assess the similarity between different phenotypes is hierarchical clustering, that clusters the phenotypes based in similarity amongst themselves, one instance is shown in the following cluster dendrogram.
 
-[Dendrogram](https://github.com/Harmanjit/vslab_workflow/blob/master/dendo.pdf)
+![Dendrogram](https://github.com/Harmanjit/vslab_workflow/blob/master/dendo.pdf)
 
 
 
@@ -145,9 +145,9 @@ Plot plate layouts for different known features and visualize the well variabili
 Spectral limitations allow for only few channels to be visualized at a time in the biological sample, greatly limiting simultaneous visualization of the different sub-cellular organelles. In order to overcome this problem at the post-imaging stage, data from different plates/ assay but that are a part of same experiment need to be plotted in one plot.
 In our lab, permutation testing is being tried to integrate the data from different assays. We define the null  and alternate distribution based on the similarity matrix between the reps and non-reps (by reps we mean the correlation coefficient of the same treatments across different plates and by non-rep we mean the different treatments in the same/different plates). Once the significance of phenotype is established, then exact p-value is calculated as shown in the plot. 
 
-[Null Distribution](https://github.com/Harmanjit/vslab_workflow/blob/master/shared.png)
+![Null Distribution](https://github.com/Harmanjit/vslab_workflow/blob/master/shared.png)
 
 This p-value for different pair of assays is amenable for comparison and is plotted on the scatter plot. This plot explains when the two pairs of assays are behaving in same way, in other words, if same treatment results in similar changes in two different cellular organelles. 
 
-[Alternate Distribution](https://github.com/Harmanjit/vslab_workflow/blob/master/unshared.png)
+![p-value plot](https://github.com/Harmanjit/vslab_workflow/blob/master/unshared.png)
 

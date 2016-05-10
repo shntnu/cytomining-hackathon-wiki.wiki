@@ -3,34 +3,27 @@ _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morpholo
 ## Biological motivations
 _Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-From Huber Group website: _interests include "High-throughput multidimensional phenotyping: mapping gene-gene and gene-drug interactions through computational image analysis of cell and tissue microscopy, machine learning and mathematical modelling."_
+From Huber Group website: 
+_interests include "High-throughput multidimensional phenotyping: mapping gene-gene and gene-drug interactions through computational image analysis of cell and tissue microscopy, machine learning and mathematical modelling."_
 Types of perturbations uses in previous experiments we have analyzed include 
 - double knockdown RNAi
 - drug screening on primary tumour samples
 - screening of yeast gene deletion libraries
-
-(What we do)
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
 The Huber group uses and develops [EBImage](http://bioconductor.org/packages/EBImage/), an image processing and analysis toolbox for R. EBImage offers standard functionality, including image I/O, filtering, and segmentation. Useful aspects of its feature extraction algorithm are that it is easy to apply to layers (e.g. nuclei or tissue), and that it allows for computation of quantiles of image feature distributions rather than just mean or standard deviation; and more generally, that it seamlessly integrates with all the statistical functions of R (hypothesis tests, many different regression methods, machine learning such as clustering and classiciation, publication quality graphics, integration with other data types e.g. `omics). EBImage is distributed through [Bioconductor](http://www.bioconductor.org/), and is currently maintained by Andrzej Oles of the Huber Group.
 
-(How we do it)
-
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
 Usually systematically bad imaging runs are caught by the experimenter and this information goes into the screen log file. Diagnostic plots and reports visualizing cell features at each level of analysis (image, well, batch) are made, and outlier detection can be rapidly made by assessing these plots. We automated that if/when needed. We organised the image data using the Bioconductor package [imageHTS](http://bioconductor.org/packages/imageHTS/), which also allows for cell label training and prediction to distinguish cells of interest from phenotypically uninteresting cells or problematic cells (e.g. over-exposed).  Cell Profiler is also very popular at EMBL.
 
-(How we do it)
-
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._
 
 Missing values are handled by setting them to NA, which is a built-in feature of the R language. NA values are correctly handled by base R functions and many R packages.
-
-(How we do it)
 
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
@@ -41,7 +34,7 @@ Experimental design is first discussed before imaging to assess if the plate lay
 ## Transform features 
 _Transform features as appropriate, e.g. log transform._
 
-Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. 5% quantile of the feature distribution, or more systematically using packages such as vsn.
+Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. 5% quantile of the feature distribution, or more systematically using packages such as [vsn](http://bioconductor.org/packages/vsn/).
 
 
 ## Correct for systematic effects

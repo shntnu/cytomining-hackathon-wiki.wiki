@@ -20,7 +20,7 @@ We have developed the SPADE algorithm for uncovering the underlying cellular hie
 * SPADE clusters the cells and constructs a minimum spanning tree to approximate the skeleton of the union cloud. This SPADE tree represents all cell types that exist in at least one sample. Different branches correspond to different cell types or cell activity. Here is one example of SPADE tree derived from flow cytometry measurement of cell cycle markers in a drug response dataset, where different parts of the tree correspond to different stages of the cell cycle.    
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135801/86d670f0-1648-11e6-8a45-fc9991df7ff0.png" width="600">
 * The SPADE tree can be used to visualize an individual samples, showing which part of the tree is occupied by cells in this sample (in other words, which cell types exist in this sample, how cells in this sample are distributed on the tree).  This example dataset contains 14 controls, and 14 samples treated by different drugs. From the figure below, we can observe that control samples exhibit similar distributions. Samples corresponding to the same drug mechanism lead to similar distribution. 
-<img src="https://cloud.githubusercontent.com/assets/18299367/15135844/e7dc3f10-1648-11e6-88b4-1135354a38df.png" width="600">
+<img src="https://cloud.githubusercontent.com/assets/18299367/15135910/e3cc1386-1649-11e6-9752-2214e5ad291c.png" width="600">
  
 
 

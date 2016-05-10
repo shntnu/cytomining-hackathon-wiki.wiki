@@ -7,7 +7,6 @@
 [[Workflow|Data-analysis-workflow-for-morphological-profiling]]
 
 ### Groups
-- [[Andrews (Sunnybrook Health Sciences)|Workflow-Andrews-lab]]
 - [[Bakal (Inst. Cancer Research London)|Workflow-Bakal-lab]]
 - [[Borgeson (Recursion)|Workflow-Borgeson-lab]]
 - [[Boutros (German Cancer Research Center)|Workflow-Boutros-lab]]

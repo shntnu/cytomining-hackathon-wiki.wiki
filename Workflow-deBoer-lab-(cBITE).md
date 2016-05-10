@@ -1,7 +1,3 @@
-_italic_
-**bold**
-##Header
-[[link|linking folder]]
 ##cBITE
 Research in cBITE is dedicated to understanding and applying basic cell biological principles in the field of biomedical engineering. The research program is characterized by a holistic approach to both discovery and application, aiming at combining high throughput technologies, computational modeling and experimental cell biology to streamline the wealth of biological knowledge to real clinical applications. 
 ## Biological motivations

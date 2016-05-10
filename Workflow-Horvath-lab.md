@@ -4,7 +4,7 @@ The biological motivation for morphological profiling in Horvath group at the In
 ## Image analysis and feature extraction
 Non-uniform illumination is corrected using CIDRE method ([Smith et al, 2015](https://dx.doi.org/10.1038/nmeth.3323)) as a preprocessing step for image analysis. CIDRE creates illumination model for each channel using all recorded images of the channel in a plate, and uses the model with energy minimization to correct illumination.
 
-
+![](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Horvath_cidre.png)
 
 Mostly CellProfiler and some algorithms in Matlab are used to segment nuclei and cell cytoplasm or regions surrounding the nuclei. From the segmented regions we measure various intensity, shape and texture features for our phenotype studies as well as for studies related to individual cells.
 

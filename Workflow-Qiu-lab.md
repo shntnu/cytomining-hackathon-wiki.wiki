@@ -23,7 +23,7 @@ We have developed the SPADE algorithm for uncovering the underlying cellular hie
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135910/e3cc1386-1649-11e6-9752-2214e5ad291c.png" width="600">
 * To quantify the distance among the distribution above, we use the Earth Mover's Distance (EMD).  EMD can serve as a distance metric between probability distributions, which taking into account additional structures, which is the SPADE tree. Below is the 28*28 EMD matrix for the 28 distributions above, showing clear patterns of the controls and drugs with similar mechanisms. We tried a few other distance measures (KL, L2, KS, etc), but the resulting distance matrices were not as clean as the one from EMD.  
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135927/26708ac8-164a-11e6-9889-c2977969b4e8.png" width="300">
-
+* The EMD distance matrix can serve as the input (kernel matrix) for subsequent machine learning algorithms, for the purpose of clustering and classification of samples.
 
  
 

@@ -27,4 +27,4 @@
 
 - **Jake Jaffe**  is the Associate Director of the Proteomics Platform and Director of the LINCS Proteomic Characterization Center for Signaling and Epigenetics
 
-- **Paul Clemoncs** is director of computational chemical biology research in the Center for the Science of Therapeutics at the Broad Institute of MIT and Harvard. Clemons and his team use quantitative measurement, computational, and visualization techniques to enable systematic use of small molecules to explore biology, especially disease biology.
+- **Paul Clemons** is director of computational chemical biology research in the Center for the Science of Therapeutics at the Broad Institute of MIT and Harvard. Clemons and his team use quantitative measurement, computational, and visualization techniques to enable systematic use of small molecules to explore biology, especially disease biology.

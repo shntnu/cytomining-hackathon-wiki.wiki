@@ -23,7 +23,7 @@
 | 12:25 - 13:00 | Break | - |
 | 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |
 | 14:30 - 15:15 | Hack! (Plan TBD) | All participants | 
-| 15:15 - 15:30 | Guest lecture | Noam Shoresh | 
+| 15:15 - 15:30 | Some thoughts about visualizing high throughput imaging data | Noam Shoresh (guest speaker) | 
 | 15:30 - 17:00 | Hack! (Plan TBD) | All participants | 
 | 18:00 -       | Dinner at [Area Four](http://areafour.com/)| All participants | 
 

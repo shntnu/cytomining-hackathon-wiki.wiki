@@ -23,3 +23,5 @@
 - **Karthik Shekhar** is a postdoctoral associate with Aviv Regev. He graduated in 2015 with a PhD chemical engineering in MIT. He is interesting in understanding the cellular organization, dynamics and development of complex tissues using single-cell approaches. 
 
 - **Noam Shoresh**  received his PhD in theoretical particle physics and did his post-doc in the same field. He then joined an experimental evolution lab as a computational biology post doc, following which he joined the Broad Epigenomics Production group. His long term interest is in visualizing data stemming from the needs of his own computational work.
+
+- **Jake Jaffe**  is the Associate Director of the Proteomics Platform and Director of the LINCS Proteomic Characterization Center for Signaling and Epigenetics

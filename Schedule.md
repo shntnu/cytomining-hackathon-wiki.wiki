@@ -12,7 +12,7 @@
 | :-------------| :---------- | :----- |
 | 08:00 - 08:30 | Registration | - |
 | 08:30 - 09:00 | Breakfast | - |
-| 09:00 - 09:15 | Welcoming remarks | Anne Carpenter |
+| 09:00 - 09:15 | Welcoming remarks | [Anne Carpenter](http://www.broadinstitute.org/~anne/) |
 | 09:15 - 09:45 | Introductions and motivations | All participants |
 | 09:45 - 11:15 | Overviews of typical profiling workflow | First batch of participants |
 | 11:15 - 11:30 | Break | - |

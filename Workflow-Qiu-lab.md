@@ -17,9 +17,12 @@ We have developed the SPADE algorithm for uncovering the underlying cellular hie
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135717/953b5cb0-1647-11e6-8932-edb3ca6c6d99.png" width="400">
 * SPADE first performs density-dependent downsampling and concatenate the samples. This process creates a "union" sample that correspond to the union of all individual point clouds in this dataset.   
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135586/f1e9273c-1645-11e6-9875-608eac9e747d.png" width="170">
-* SPADE clusters the cells and constructs a minimum spanning tree to approximate the skeleton of the cloud. In the SPADE tree, different branches correspond to different cell types or cell activity. Here is one example of SPADE tree derived from flow cytometry measurement of cell cycle markers in a drug response dataset, where different parts of the tree correspond to different stages of the cell cycle.    
+* SPADE clusters the cells and constructs a minimum spanning tree to approximate the skeleton of the union cloud. This SPADE tree represents all cell types that exist in at least one sample. Different branches correspond to different cell types or cell activity. Here is one example of SPADE tree derived from flow cytometry measurement of cell cycle markers in a drug response dataset, where different parts of the tree correspond to different stages of the cell cycle.    
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135801/86d670f0-1648-11e6-8a45-fc9991df7ff0.png" width="600">
+* The SPADE tree can be used to visualize an individual samples, showing which part of the tree is occupied by cells in this sample (in other words, which cell types exist in this sample, how cells in this sample are distributed on the tree).  This example dataset contains 14 controls, and 14 samples treated by different drugs. From the figure below, we can observe that control samples exhibit similar distributions. Samples corresponding to the same drug mechanism lead to similar distribution. 
+<img src="https://cloud.githubusercontent.com/assets/18299367/15135844/e7dc3f10-1648-11e6-88b4-1135354a38df.png" width="600">
  
+
 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._

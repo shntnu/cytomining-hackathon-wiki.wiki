@@ -19,7 +19,7 @@
 | 11:30         | Lunch is served | - |
 | 11:30 - 11:45 | Guest lecture | Paul Clemons |
 | 11:50 - 12:05 | Guest lecture | Rajiv Narayan |
-| 12:10 - 12:25 | Guest lecture | Jake Jaffe |
+| 12:10 - 12:25 | Proteomic Connectivity Maps | Jake Jaffe (guest speaker) |
 | 12:25 - 13:00 | Break | - |
 | 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |
 | 14:30 - 15:15 | Hack! (Plan TBD) | All participants | 

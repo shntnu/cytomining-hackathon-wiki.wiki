@@ -11,8 +11,8 @@ We do not have experience in dealing with images. We have been relying on our co
 * Features from image-based data can be highly correlated. We typically perform agglomerative hierarchical clustering to cluster features into groups containing highly correlated features. After that, an average feature is created from each group, so that highly correlated/redundant features are collapsed.  
 * Features can be selected or ranked based on training labels of the images. For example, for more informative features, their distributions should be relatively similar across images derived under the same perturbation condition, and more different across images derived under different conditions. Such a uni-variate criterion can be used to select features or rank order features. 
 
-## Visualize the cellular heterogeneity
-_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
+## Visualize the cellular heterogeneity and correlate with phenotypic features 
+We have developed an algorithm _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
 
 ## Create per-well profiles 
@@ -33,4 +33,5 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 ## References
 * Ref 1
 * Ref 2
-* ...
+* [Ljosa 2013] Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. [Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment](http://dx.doi.org/10.1177/1087057113503553). J Biomol Screen. 2013;18: 1321–1329.
+

@@ -15,9 +15,10 @@ Acapella/Columbus (PerkinElmer) and CellProfiler.
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-We upload all data (well-level data, single-cell data and montages of raw images and segmentation outlines) to our high-content imaging analysis tool "Phaedra".
+We upload all data (well-level data, single-cell data and montages of raw images and segmentation outlines) to "Phaedra", an open-source high-content imaging analysis tool.
 
 ![](https://github.com/SteffenJaensch/hello-world/blob/master/phaedra.png)
+http://www.phaedra.io/
 
 In Phaedra, heat maps, scatter plots and image views are linked with each other and help to efficiently identify and reject wells with technical artifacts by manual inspection. Wells can be sorted across plates by (QC-)features to narrow down the set of wells that are likely to have artifacts. Training sets for supervised machine learning can be assembled interactively by placing wells or single cells in 'silos' and Knime workflows can be executed directly in Phaedra.  
 

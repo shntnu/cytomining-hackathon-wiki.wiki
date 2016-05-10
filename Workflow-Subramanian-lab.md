@@ -23,7 +23,7 @@ CMap uses the L1000 assay to measure a reduced representation of the transcripto
 
 
 ## Select features / reduce dimensionality
-All features (978 genes) are used and weighted equally
+All features (978 genes) are used and weighted equally. Inferred genes are generally not used unless it is necessary to combine L1000 data with external data sets
 
 ## Measure similarity between profiles
 Spearman correlation and the weighted Kolmogorov-Smirnov statistic (see GSEA reference) are the most common similarity measures between signatures.

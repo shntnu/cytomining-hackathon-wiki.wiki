@@ -61,6 +61,10 @@ _An appropriate similarity metric is crucial to the downstream analysis. Pearson
 
 Correlation is used to measure profile similarity. For genetic interaction screens, profiles can additionally be used to assess the direction of interactions. Fisher et al. first calculate the "phi" vector that capturing the difference between the observed phenotype and the expected phenotype (sum of the profile vectors from the individual knockdowns) in the N-dimensional phenotypic space. If the phi vector is parallel or anti-parallel to one of the individual knockdown vectors, this can indicate an aggravating or alleviating interaction.
 
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/interactionExample.png" width="400">
+
+Taken from Fischer et al. (2015).
+
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 

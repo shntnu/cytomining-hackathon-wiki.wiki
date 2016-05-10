@@ -18,7 +18,7 @@
 | 11:15 - 11:30 | Break | - |
 | 11:30         | Lunch is served | - |
 | 11:30 - 11:45 | Introduction to small-molecule profiling | [Paul Clemons](https://www.broadinstitute.org/scientific-community/science/programs/csoft/chemical-biology/paul-clemons) (guest speaker) |
-| 11:50 - 12:05 | Guest lecture | [Rajiv Narayan](http://www.lincscloud.org/team/) (guest speaker) |
+| 11:50 - 12:05 | (Guest lecture) | [Rajiv Narayan](http://www.lincscloud.org/team/) (guest speaker) |
 | 12:10 - 12:25 | Proteomic Connectivity Maps | [Jake Jaffe](http://www.broadinstitute.org/~jjaffe/) (guest speaker) |
 | 12:25 - 13:00 | Break | - |
 | 13:00 - 14:30 | Overviews of typical profiling workflow | Second batch of participants |

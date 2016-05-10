@@ -18,7 +18,7 @@ The Huber group uses and develops [EBImage](http://bioconductor.org/packages/EBI
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-Usually systematically bad imaging runs are caught by the experimenter and this information goes into the screen log file. Diagnostic plots and reports visualizing cell features at each level of analysis (image, well, batch) are made, and outlier detection can be rapidly made by assessing these plots. We automated that if/when needed. We organised the image data using the Bioconductor package [imageHTS](http://bioconductor.org/packages/imageHTS/), which also allows for cell label training and prediction to distinguish cells of interest from phenotypically uninteresting cells or problematic cells (e.g. over-exposed).  Cell Profiler is also very popular at EMBL.
+Usually systematically bad imaging runs are caught by the experimenter and this information goes into the screen log file. Diagnostic plots and reports visualizing cell features at each level of analysis (image, well, batch) are made, and outlier detection can be rapidly made by assessing these plots. We automated that if/when needed. We organise the image data using the Bioconductor package [imageHTS](http://bioconductor.org/packages/imageHTS/), which also allows for cell label training and prediction to distinguish cells of interest from phenotypically uninteresting cells or problematic cells (e.g. over-exposed).  Cell Profiler is also very popular at EMBL.
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._

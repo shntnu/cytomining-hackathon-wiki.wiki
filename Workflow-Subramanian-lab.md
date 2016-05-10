@@ -7,7 +7,7 @@ Types of perturbations: Compounds, knockdown using RNAi reagents, knockout with 
 
 ## Workflow
 
-CMap uses the L1000 assay to measure a reduced representation of the transcriptome. L1000 is a bead-based, high-throughput gene expression assay in which cultured cells are treated with various chemical and genetic perturbations and the corresponding transcriptional responses are measured. The data are processed through a computational pipeline that converts raw flourescence intensity into differential gene expression sigantures. We take advantage of the high degree of inter-gene correlations to reduce the number of gene measurements needed to generate meaningful perturbational signatures from ~20,000 genes to ~1,000 genes (precisely 978 genes).
+CMap uses the L1000 assay to measure a reduced representation of the transcriptome. L1000 is a bead-based, high-throughput gene expression assay in which cultured cells are treated with various chemical and genetic perturbations and the corresponding transcriptional responses are measured. The data are processed through a computational pipeline that converts raw flourescence intensity into differential gene expression signatures. We take advantage of the high degree of inter-gene correlations to reduce the number of gene measurements needed to generate meaningful perturbational signatures from ~20,000 genes to ~1,000 genes (precisely 978 genes).
 
 ![CMap_workflow](http://www.lincscloud.org/l1000/images/L1000_data_flow.png)
 

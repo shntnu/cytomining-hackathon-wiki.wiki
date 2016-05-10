@@ -15,7 +15,7 @@ _Use image analysis software to extract features from images. This results in a 
 
 The Huber group uses and develops [EBImage](http://bioconductor.org/packages/EBImage/), an image processing and analysis toolbox for R. EBImage offers standard functionality, including image I/O, filtering, and segmentation. Useful aspects of its feature extraction algorithm are that it is easy to apply to layers (e.g. nuclei or tissue), and that it allows for computation of quantiles of image feature distributions rather than just mean or standard deviation; and more generally, that it seamlessly integrates with all the statistical functions of R (hypothesis tests, many different regression methods, machine learning such as clustering and classiciation, publication quality graphics, integration with other data types e.g. `omics). EBImage is distributed through [Bioconductor](http://www.bioconductor.org/), and is currently maintained by Andrzej Oles of the Huber Group.
 
-<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/EBImage.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/EBImage.png" width="600">
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
@@ -38,7 +38,7 @@ _Transform features as appropriate, e.g. log transform._
 
 Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. 5% quantile of the feature distribution, or more systematically using packages such as [vsn](http://bioconductor.org/packages/vsn/).
 
-<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/glogExample.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/glogExample.png" width="600">
 
 ## Correct for systematic effects
 _Systematic noise such as plate effects need to handled._

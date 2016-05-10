@@ -15,6 +15,8 @@ _Use image analysis software to extract features from images. This results in a 
 
 The Huber group uses and develops [EBImage](http://bioconductor.org/packages/EBImage/), an image processing and analysis toolbox for R. EBImage offers standard functionality, including image I/O, filtering, and segmentation. Useful aspects of its feature extraction algorithm are that it is easy to apply to layers (e.g. nuclei or tissue), and that it allows for computation of quantiles of image feature distributions rather than just mean or standard deviation; and more generally, that it seamlessly integrates with all the statistical functions of R (hypothesis tests, many different regression methods, machine learning such as clustering and classiciation, publication quality graphics, integration with other data types e.g. `omics). EBImage is distributed through [Bioconductor](http://www.bioconductor.org/), and is currently maintained by Andrzej Oles of the Huber Group.
 
+<img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/EBImage.png" width="400">
+
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 

@@ -6,6 +6,7 @@
 - Tanya (BITS) will help calibrate at 7:45AM
 - email help@broadinstitute.org with any questions
 - Alison will go to BITS desk if any tech problems arise
+- Set aside 3 lunches for guest speakers 
 
 ### 3-screen setup
 

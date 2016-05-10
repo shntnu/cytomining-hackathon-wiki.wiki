@@ -2,9 +2,9 @@
 The biological motivation for morphological profiling in Horvath group at the Institute for Molecular Medicine Finland (FIMM), University of Helsinki, and at the Hungarian Academy of Sciences is to screen drugs for patient-derived cells and find the most suitable drug or a combination of drugs for individual patient. The collection including over 500 approved and on-trial drugs have been tested for multiple different types of cancers for patient-derived cells and cell lines.
 
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
+Non-uniform illumination is corrected using CIDRE method [[Smith et al, 2015](https://dx.doi.org/10.1038/nmeth.3323)] as a preprocessing step for image analysis.
 
-(How we do it)
+Mostly CellProfiler and some algorithms in Matlab are used to segment nuclei and cell cytoplasm or regions surrounding the nuclei. From the segmented regions we measure various intensity, shape and texture features for our phenotype studies as well as for studies related to individual cells.
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
@@ -52,6 +52,6 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 ---
 
 ## References
-* Ref 1
+* Smith, K., Li, Y., Piccinini, F., Csucs, G., Balazs, C., Bevilacqua, A., & Horvath, P. (2015). CIDRE: an illumination-correction method for optical microscopy. Nature methods, 12(5), 404-406. [https://dx.doi.org/10.1038/nmeth.3323](https://dx.doi.org/10.1038/nmeth.3323)
 * Ref 2
 * ...

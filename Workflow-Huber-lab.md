@@ -46,17 +46,17 @@ Spatial biases in signal on plates are visualized using plate and screen plots. 
 ## Select features / reduce dimensionality
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
-(How we do it)
-
 Feature correlation across technical replicates is used to remove features that have high technical variation. If biological replicates are present, the iterative fitting method of Fischer et al. may be used to identify the most informative and orthogonal features from the remaining feature set. The procedure is inspired by PCA, but has a number of advantages. First, original features are returned by the algorithm, as opposed to linear combinations of them. Second, the method starts by fitting a series of simple models (pairs of features) and iteratively fits more complex models until all informative features have been chosen. By contrast, PCA fits all features all at once, and so can be more susceptible to technical problems with the fitting procedure. If no biological replicates are present, PCA is still a good choice for reducing the dimensionality.
 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
+There is no single approach that we take. It depends on the experiment and what kind of signal the experiment is looking for. For most purposes, summarizing by the median is usually a sensible choice.
+
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
-There is no single approach that we take. It depends on the experiment and what kind of signal the experiment is looking for. For most purposes, summarizing by the median is usually a sensible choice.
+Correlation is used to measure profile similarity. For genetic interaction screens, profiles can additionally be used to assess the direction of interactions. Fisher et al. first calculate the "phi" vector that capturing the difference between the observed phenotype and the expected phenotype (sum of the profile vectors from the individual knockdowns) in the N-dimensional phenotypic space. If the phi vector is parallel or anti-parallel to one of the individual knockdown vectors, this can indicate an aggravating or alleviating interaction.
 
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 

@@ -18,7 +18,7 @@ We have developed the SPADE algorithm for uncovering the underlying cellular hie
 * SPADE first performs density-dependent downsampling and concatenate the samples. This process creates a "union" sample that correspond to the union of all individual point clouds in this dataset.   
 <img src="https://cloud.githubusercontent.com/assets/18299367/15135586/f1e9273c-1645-11e6-9875-608eac9e747d.png" width="170">
 * SPADE clusters the cells and constructs a minimum spanning tree to approximate the skeleton of the cloud. In the SPADE tree, different branches correspond to different cell types or cell activity. Here is one example of SPADE tree derived from flow cytometry measurement of cell cycle markers in a drug response dataset, where different parts of the tree correspond to different stages of the cell cycle.    
-<img src="https://cloud.githubusercontent.com/assets/18299367/15135801/86d670f0-1648-11e6-8a45-fc9991df7ff0.png" width="270">
+<img src="https://cloud.githubusercontent.com/assets/18299367/15135801/86d670f0-1648-11e6-8a45-fc9991df7ff0.png" width="470">
  
 
 ## Create per-well profiles 

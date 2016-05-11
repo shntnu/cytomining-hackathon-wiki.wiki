@@ -18,12 +18,13 @@ Mostly CellProfiler and some algorithms in Matlab are used to segment nuclei and
 We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al., 2011](https://dx.doi.org/10.1177/1087057111414878)) for annotation of a training set of cells and then to classify all segmented cells of the experiment. Advanced Cell Classifier is software for supervised machine learning with approximately 20 classifiers and many tools to aid teaching of the model and to find new phenotypes.
 
 ## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
-
-(How we do it)
+* Features are normalized based on the mean of all DMSO wells. This mean value is also used as a first point in our drug profiles.
 
 ## Correct for systematic effects
-Based on our earlier experiments with non imaging-based assays we leave the first (1.) and the last (24.) column empty in our current 384 well plate set design.
+* Based on our earlier experiments with non imaging-based assays we leave the first (1.) and the last (24.) column empty in our current 384 well plate set design.
+* We visualize cell counts in heatmaps to detect systematic effects on plates and between plates.
+* We visualize cell counts in negative control, positive control and in wells without DMSO to detect variation between plates.
+* We calculate Z-factor for each plate.
 
 ## Select features / reduce dimensionality
 * In case of smaller experiments we do not apply feature reduction (~200-500 features). For bigger dataset we use PCA or weka's InfoGain package.

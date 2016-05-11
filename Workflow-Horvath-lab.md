@@ -16,7 +16,7 @@ _Flag/remove images that are affected by technical artifacts or segmentation err
 
 ## Phenotypic classification
 
-- We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al., 2011](https://dx.doi.org/https://dx.doi.org/10.1177/1087057111414878)) for annotation of a training set of cells and then to classify all segmented cells of the experiment.
+- We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al., 2011](https://dx.doi.org/10.1177/1087057111414878)) for annotation of a training set of cells and then to classify all segmented cells of the experiment. Advanced Cell Classifier is software for supervised machine learning with approximately 20 classifiers and many tools to aid teaching of the model and to find new phenotypes.
 
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._

@@ -22,7 +22,7 @@ Remove wells with known problems identified either in the previous step or elsew
 ## Normalize features and correct for systematic effects
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
-We fit a ridge regression model, $R(X) \approx Y$, to model systematic plate and experimental effects. Here, $X$ is a by-group, one-hot encoded matrix containing information on an experiment, plate, row and column, and $Y$ are the CP (or downstream) features. We use $Y - R(X)$ as our detrended, normalized features. This handles any systematic plate effects and experimental effect simultaneously.
+We fit a ridge regression model, $R(X) \approx Y$, to model systematic plate and experimental effects. Here, $X$ is a matrix containing information on an experiment, plate, row and column, and $Y$ are the CP (or downstream) features. We use $Y - R(X)$ as our detrended, normalized features. This handles any systematic plate effects and experimental effect simultaneously.
 
 ## Select features / reduce dimensionality
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_

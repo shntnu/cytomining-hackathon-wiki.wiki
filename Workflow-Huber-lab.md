@@ -74,7 +74,7 @@ Taken from Fischer et al. (2015).
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
-The type of downstream analysis is highly dependent on the biological question asked by the experiment and the interests of our biologist or clinical colleagues. Tools commonly used by the lab are [ggplot2](https://github.com/hadley/ggplot2) (for visualization), clustering, linear model fitting, gene set enrichment analysis, and PCA. knitr/sweave reproducible research documents are used to keep track of the downstream analysis and eventual production of paper figures.
+The type of downstream analysis is highly dependent on the biological question asked by the experiment and the interests of our biologist or clinical colleagues. Tools commonly used by the lab are R-shiny, [ggplot2](https://github.com/hadley/ggplot2) (for visualization), clustering, linear model fitting, gene set enrichment analysis, and PCA. knitr/sweave reproducible research documents are used to keep track of the downstream analysis and eventual production of paper figures.
 
 ---
 

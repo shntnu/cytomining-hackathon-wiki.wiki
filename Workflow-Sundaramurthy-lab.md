@@ -54,7 +54,7 @@ MotionTracking, that is built on Pluk platform (http://pluk.mpi-cbg.de/projects/
  - Get rid of those rows with more than some percentage of NAs, lets say ~ 50%. This is uncommon.
  - There are some NAs that are converted to 0 (like bacterial features in non-infected cells)
 - Features with 0 standard deviation are removed
-
+-  The density plots of all observations are made to identify the parent distribution. If the distribution is flat for some features, those features are removed from subsequent analysis.
 
 
 
@@ -88,9 +88,7 @@ The per treatments Z score is shown in this plot and we can see that we get z-sc
 
 ## Transform features
 
-The feature Transformations like principle component analysis and factor analysis have been tried and did not yield favorable results. 
-The normalization is also a type of feature transformation that is regularly employed. It is easy to make out the differences in different treatment conditions after transforming the data to Z-scores. 
-The density plots of all observations are made to identify the parent distribution. If the distribution is flat for some features, those features are removed from subsequent analysis, these features introduce significant noise when feature reduction techniques like PCA are applied. Also these features can not be removed using the redundant feature removal.
+The feature Transformations like principle component analysis are rarely used. 
 
 
 

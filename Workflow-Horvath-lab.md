@@ -45,4 +45,3 @@ We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al.
 ## References
 * Horvath, P., Wild, T., Kutay, U., Csucs, G. (2011). Machine learning improves the precision and robustness of high-content screens, using non-linear multi-parametric methods to analyze screening results. Journal of Biomolecular Screening, 16(9), 1059-1067.[https://dx.doi.org/10.1177/1087057111414878 ](https://dx.doi.org/10.1177/1087057111414878)
 * Smith, K., Li, Y., Piccinini, F., Csucs, G., Balazs, C., Bevilacqua, A., & Horvath, P. (2015). CIDRE: an illumination-correction method for optical microscopy. Nature methods, 12(5), 404-406. [https://dx.doi.org/10.1038/nmeth.3323](https://dx.doi.org/10.1038/nmeth.3323)
-* ...

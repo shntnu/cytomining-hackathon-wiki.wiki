@@ -58,6 +58,7 @@ Pearson
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
 We have invested a lot of time into this element, particularly with respect to the incorporation of metabolomic profiling data and the subsequent predictions of compound MOAs from complex mixtures. We have used Cytoscape and Gephi extensively for this, as well as a number of in-house display methods. This is a key challenge for our team, and visualization approaches have a strong impact on lead selection and prioritization, particularly among non-specialists in informatics.
+
 ---
 
 ## References

@@ -42,5 +42,5 @@ This dataset has a total of 103 compounds/perturbations to be classified into 13
 
 ## References
 * Qiu P, Simonds EF, Bendall SC, Gibbs KD Jr, Bruggner RV, Linderman MD, Sachs K, Nolan GP, Plevritis SK. [Extracting a cellular hierarchy from high-dimensional cytometry data with SPADE](http://www.ncbi.nlm.nih.gov/pubmed/21964415), _Nature Biotechnology_, 2011 Oct 2;29(10):886-91. doi: 10.1038/nbt.1991.
-* Qiu P, Inferring phenotypic properties from single-cell characteristics. _PLoS One_. 2012;7(5):e37038. doi: 10.1371/journal.pone.0037038. Epub 2012 May 25.
-* Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment. _J Biomol Screen._ 2013;18: 1321–1329.
+* Qiu P, [Inferring phenotypic properties from single-cell characteristics](http://www.ncbi.nlm.nih.gov/pubmed/22662133). _PLoS One_. 2012;7(5):e37038. doi: 10.1371/journal.pone.0037038. Epub 2012 May 25.
+* Ljosa V, Caie PD, Ter Horst R, Sokolnicki KL, Jenkins EL, Daya S, et al. [Comparison of methods for image-based profiling of cellular morphological responses to small-molecule treatment]((http://jbx.sagepub.com/content/18/10/1321)). _J Biomol Screen._ 2013;18: 1321–1329.

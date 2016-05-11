@@ -1,61 +1,35 @@
 _**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
 
 ## Biological motivations
-_Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
+We are attempting to reconstruct the physical structure, connectivity, and activity of neurons at the nanoscale in a cubic millimeter of neural tissue.
 
 ## Image analysis and feature extraction
-_Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-(How we do it)
+Physical activity is recorded using two-photon microscopy in animals performing a learned visual task.  We sacrifice these animals and extract a portion of the cortex imaged in 2photon, embed in epon resin, image with X-ray tomography at 20-50nm resolution, then use a microtome and scanning electron microscope to image at 30nm (slice) x 4nm x 4nm.  At that resolution, 1 mm^3 == 2 Petavoxels of imaging data (33K slices by 250Kx250K pixels).
+
+These three modalities will be co-registered.  The EM images will be used to extract structure and connectivity (synapse) data of the sample, using convolutional neural networks to solve the segmentation problem via pixel affinities & thresholding.
 
 ## Image quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-(How we do it)
+Most failures are due to physical loss or damage of the sample during cutting, or poor focus on the sample during imaging.  The latter we can solve by reimaging, but our methods have to be robust to missing slices and physical artifacts (folding, tearing) in the physical sample.  The X-ray data will provide a backup path to good co-registration of slices.
 
 ## Data cleaning
-_Filter out or impute missing values in the data matrix._
 
-(How we do it)
+We postprocess segmentations from the CNN to produce better segmentations.  Biologists proofread the final segmentation, usually for a subset of neurons that they will then do further analysis on.
 
-## Normalize features
-_Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
+## Normalize features, Transform features, Correct for systematic effects
 
-(How we do it)
-
-## Transform features 
-_Transform features as appropriate, e.g. log transform._
-
-(How we do it)
-
-## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
-
-(How we do it)
+Not really applicable to our work.
 
 ## Select features / reduce dimensionality
-_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
-(How we do it)
-
-## Create per-well profiles 
-_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
-
-(How we do it)
-
-## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
-
-(How we do it)
-
-## Downstream analysis / visualization
-_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
+We can reduce the final result to a connectivity/interaction graph that is much smaller than the original imaging data.  This is the primary data of interest to the biologists.
 
 ---
 
 ## References
-* Ref 1
-* Ref 2
-* ...
+* [Our approach (somewhat out of date)](http://arxiv.org/abs/1303.7186)
+* [Learning pixel affinities](http://papers.nips.cc/paper/3887-maximin-affinity-learning-of-image-segmentation)
+* [Biological analysis of a much smaller subvolume of cortex](http://www.cell.com/cell/abstract/S0092-8674(15)00824-7?_returnURL=http%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867415008247%3Fshowall%3Dtrue)
+* [Another analysis, from the visual cortex](http://www.sciencedirect.com.ezp-prod1.hul.harvard.edu/science/article/pii/S0092867416301350)

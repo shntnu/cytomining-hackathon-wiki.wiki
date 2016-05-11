@@ -4,6 +4,10 @@ Research in cBITE is dedicated to understanding and applying basic cell biologic
 ## Biological motivations
 **Types of perturbations:** The TopoChip, a micro topography screening platform, enables the assessment of cell response to 2176 unique topographies in a single high-throughput screen. The topographical features were randomly selected from an in silico library of more than 150 million of topographies, which were designed from algorithm that synthesized patterns based on simple geometric elements –  circles, triangles and rectangles (Unadkat et al, 2011).
 
+![](https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/figure 1_3.jpg)
+
+Electron microscope image of the TopoChip, showing the different surface topographies in each unit.
+
 **Biological problems:** Topographical cues, have been repeatedly shown to dramatically influence cell behavior and phenotype. We perform high throughput screening to evaluate cellular response, cell morphology and the expression of phenotypic markers in response to topography. We systematically characterize the diversity of cell phenotypes, specifically, cell shape phenotypes that can be induced by topography.
 
 ![](https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig1.PNG)

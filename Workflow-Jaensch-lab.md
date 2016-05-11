@@ -30,8 +30,8 @@ In Phaedra, heat maps, scatter plots and image views are linked with each other 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._
 
-Remove features with large number of NAs (typical case: texture features on large scale for the nucleus region)
-Remove wells (i.e., rows) with NAs (typical case: well with very small number of cells, all with no cytoplasm)
+Remove features with large number of NAs (typical case: texture features on large scale for the nucleus region).
+Remove wells (i.e., rows) with NAs (typical case: well with very small number of cells, all with no cytoplasm).
 
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._

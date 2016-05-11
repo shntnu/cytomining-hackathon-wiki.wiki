@@ -10,9 +10,8 @@ Figure 1. Left raw image, right corrected image. Intensities have been scaled fo
 Mostly CellProfiler and some algorithms in Matlab are used to segment nuclei and cell cytoplasm or regions surrounding the nuclei. From the segmented regions we measure various intensity, shape and texture features for our phenotype studies as well as for studies related to individual cells.
 
 ## Image analysis quality control
-_Flag/remove images that are affected by technical artifacts or segmentation errors._
-
-(How we do it)
+* We visualize the number of segmented cells in every well of all plates to identify possibly falsely segmented wells. Often this can be seen as too many objects.
+* In case segmentation was unable to detect cells at all or missed many cells due to bad focus level in imaging, we are visually able to see this when we study the effects of a drug in increasing concentrations. The effect should be systematic. We also automatically detect these strong local minima and maxima which are visually checked.
 
 ## Phenotypic classification
 

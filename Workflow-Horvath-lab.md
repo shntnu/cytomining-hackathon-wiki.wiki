@@ -31,6 +31,8 @@ Figure 2. Classifying cells with Advanced Cell Classifier.
 * We visualize cell counts in negative control, positive control and in wells without DMSO to detect variation between plates.
 * We calculate Z-factor for each plate.
 
+Paper about quality control and plate normalization at FIMM for viability assays ([Mpindi et al., 2015](https://dx.doi.org/10.1093/bioinformatics/btv455)).
+
 ## Select features / reduce dimensionality
 * In case of smaller experiments we do not apply feature reduction (~200-500 features). For bigger dataset we use PCA or weka's InfoGain package.
 
@@ -49,4 +51,5 @@ Figure 2. Classifying cells with Advanced Cell Classifier.
 
 ## References
 * Horvath, P., Wild, T., Kutay, U., Csucs, G. (2011). Machine learning improves the precision and robustness of high-content screens, using non-linear multi-parametric methods to analyze screening results. Journal of Biomolecular Screening, 16(9), 1059-1067.[https://dx.doi.org/10.1177/1087057111414878 ](https://dx.doi.org/10.1177/1087057111414878)
+* Mpindi, J.-P., Potdar, S., Bychkov, D., Saarela, J., Saeed, K., Wennerberg, K., Aittokallio, T., Östling, P., Kallioniemi, O. (2015). Impact of normalization methods on high-throughput screening data with high hit-rates and drug testing with dose-response data. Bioinformatics.[https://dx.doi.org/10.1093/bioinformatics/btv455](https://dx.doi.org/10.1093/bioinformatics/btv455)
 * Smith, K., Li, Y., Piccinini, F., Csucs, G., Balazs, C., Bevilacqua, A., & Horvath, P. (2015). CIDRE: an illumination-correction method for optical microscopy. Nature methods, 12(5), 404-406. [https://dx.doi.org/10.1038/nmeth.3323](https://dx.doi.org/10.1038/nmeth.3323)

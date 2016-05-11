@@ -5,7 +5,10 @@ _Biological problems addressed by your group that use morphological profiling an
 
 1. Analysis of the uptake of (fluorescent) nanoparticles by cells
 2. The determination of cell cycle control mechanism in fission yeast
-3. Study of 
+3. Identification of cell phenotypes using ImageStream data with as few cell markers as possible
+4. Development of a micro nuclear assay using the ImageStream for genotoxic assessment of compounds
+
+# A TYPICAL PIPELINE FOR IDENTIFICATION OF CELL CYCLE  
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

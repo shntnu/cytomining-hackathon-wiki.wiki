@@ -33,12 +33,11 @@ Based on our earlier experiments with non imaging-based assays we leave the firs
 * After phenotypic classification using ACC we do the same for all cells in each phenotype.
 
 ## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
-
-(How we do it)
+* In our recent studies we have used cosine similarity to measure similarity between profiles. We are currently doing comparative studies to find most suitable metric for our data.
 
 ## Downstream analysis / visualization
-_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
+* We have visualization tools to help biologists to go through the results and check hit drugs.
+* We use clustering to find groups of drugs that produce similar effect on cells.
 
 ---
 

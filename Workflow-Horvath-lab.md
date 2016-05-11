@@ -15,7 +15,10 @@ Mostly CellProfiler and some algorithms in Matlab are used to segment nuclei and
 
 ## Phenotypic classification
 
-We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al., 2011](https://dx.doi.org/10.1177/1087057111414878)) for annotation of a training set of cells and then to classify all segmented cells of the experiment. Advanced Cell Classifier is software for supervised machine learning with approximately 20 classifiers and many tools to aid teaching of the model and to find new phenotypes.
+We use Advanced Cell Classifier (http://www.cellclassifier.org) ([Horvath et al., 2011](https://dx.doi.org/10.1177/1087057111414878)) for annotation of a training set of cells and then to classify all segmented cells of the experiment (Fig. 2). Advanced Cell Classifier is software for supervised machine learning with approximately 20 classifiers and many tools to aid teaching of the model and to find new phenotypes.
+
+![](https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Horvath_ACC.png)
+Figure 2. Classifying cells with Advanced Cell Classifier.
 
 ## Normalize features
 * Features are normalized based on the mean of all DMSO wells. This mean value is also used as a first point in our drug profiles.

@@ -1,9 +1,7 @@
-_**Instructions**: Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. Please write down the workflow that you use in your own group, adding new steps if needed. Also, please provide references where relevant. During the hackathon, each group will be allotted 8 minutes to present their workflow._
 
 ## Biological motivations
-_Biological problems addressed by your group that use morphological profiling and types of perturbations that are profiled._
 
-(What we do)
+At Recursion, we are primarily interested in finding treatments to rare genetic diseases. We aim to do this by finding repurposable drugs through image based high throughput screening. We use siRNA (and hopefully soon, CRISPR) to knockdown genes, identify those with strong phenotypes, and then screen those strong phenotypes with drug libraries (either internal or partner provided).
 
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._

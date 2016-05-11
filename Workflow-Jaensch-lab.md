@@ -10,7 +10,11 @@ Types of perturbations: Small molecules, some projects +/- infectious pathogens;
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 
-Acapella/Columbus (PerkinElmer) and CellProfiler.
+Acapella/Columbus ==> Well-level means and medians (NA values removed), single-cell data and montages of raw images and segmentation outlines
+
+CellProfiler
+
+For most assays relying on the instrument-based illumination correction (Opera Phenix: data-based, CV7000: reference plate based)
 
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
@@ -26,17 +30,18 @@ In Phaedra, heat maps, scatter plots and image views are linked with each other 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._
 
-(How we do it)
+Remove features with large number of NAs (typical case: texture features on large scale for the nucleus region)
+Remove wells (i.e., rows) with NAs (typical case: well with very small number of cells, all with no cytoplasm)
 
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
-(How we do it)
+z-score against DMSO controls: subtracting the mean DMSO control from each plate, then dividing by the standard deviation of all DMSO within a batch of plates. We found this approach to result in higher correlation between replicates, compared to taking the standard deviation plate-by-plate.
 
 ## Transform features 
 _Transform features as appropriate, e.g. log transform._
 
-(How we do it)
+We compute the log-transform of each intensity feature (on single-cell level) as additional features.
 
 ## Correct for systematic effects
 _Systematic noise such as plate effects need to handled._

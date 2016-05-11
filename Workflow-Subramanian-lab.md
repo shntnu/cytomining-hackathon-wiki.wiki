@@ -30,5 +30,6 @@ Spearman correlation and the weighted Kolmogorov-Smirnov statistic (see GSEA ref
 
 
 ## References
+* [L1000](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2006-7-7-r61)
 * [CMap](http://science.sciencemag.org/content/313/5795/1929.full?ijkey=ylc.v/5sDLGKI&keytype=ref&siteid=sci)
 * [GSEA](http://www.pnas.org/content/102/43/15545.full)

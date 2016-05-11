@@ -8,10 +8,12 @@ _Biological problems addressed by your group that use morphological profiling an
 3. Identification of cell phenotypes using ImageStream data with as few cell markers as possible
 4. Development of a micro nuclear assay using the ImageStream for genotoxic assessment of compounds
 
-# A TYPICAL PIPELINE FOR IDENTIFICATION OF CELL CYCLE  
+# A TYPICAL PIPELINE FOR IDENTIFICATION OF CELL CYCLE [1]
 
 # Image acquisition by imaging flow cytometry. 
 Typically use the ImageStream X platform to capture images of asynchronously growing Jurkat cells. For each cell, we captured images of brightfield and darkfield as well as fluorescent channels to measure the Propidium Iodide (PI) that quantifies DNA content and an anti-phospho-histone (pH3) antibody to identify cells in mitosis. 
+
+
 
 ## Image quality control
 After image acquisition, we used the IDEAS analysis tool (this is software that accompanies the ImageStream X software) to discard multiple cells or debris, omitting them from further analysis.
@@ -63,37 +65,14 @@ _Normalize cell features with respect to a reference distribution (e.g. by z-sco
 
 (How we do it)
 
-## Transform features 
-_Transform features as appropriate, e.g. log transform._
-
-(How we do it)
-
-## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
-
-(How we do it)
-
-## Select features / reduce dimensionality
-_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
-
-(How we do it)
 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-(How we do it)
-
-## Measure similarity between profiles
-_An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
-
-(How we do it)
-
-## Downstream analysis / visualization
-_Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
 
 ---
 
 ## References
-* Ref 1
+[1]  
 * Ref 2
 * ...

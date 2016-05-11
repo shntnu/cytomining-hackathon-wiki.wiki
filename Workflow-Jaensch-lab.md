@@ -62,7 +62,7 @@ Mean and median of each feature (already computed, in case of the Acapella scrip
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
-Pearson correlation between profiles seems to be the best choice based on how well replicates are separated from non-replicates. Spearman correlation  and cosine distance give very similar results to Pearson correlation, whereas Euclidean and Mahalanobis distance perform inferior.
+Pearson correlation between profiles seems to be the best choice based on how well replicates are separated from non-replicates. Spearman correlation  and cosine distance give very similar results to Pearson correlation, whereas Euclidean and Mahalanobis distance perform inferior in terms of separating different treatments from each other.
 
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 

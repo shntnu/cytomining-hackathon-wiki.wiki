@@ -16,13 +16,15 @@ To detect debris and out-of-focus images, we find outliers in the ImageQuality m
 
 <img src="https://github.com/Swarchal/misc/blob/master/images/outliers_density.png?raw=true" width="600">
 
-- Remove images with none of very few cells.
+- Remove images with none of very few cells. This is useful for morphological profiling as the results from images containing only 3 or so cells can vary wildly. Although this depends on the purpose of the screen, as in simple assays cell count can be an important measurement.
+
+- For the lab members using MetaXpress, they often use a PCA of the data and gate outliers in the first 3 principal components, they find this works pretty well for obvious image artefacts.
 
 
 ## Data cleaning
 
 1. Identify columns that contain all `NA` values.
-2. Remove rows containing any `NA` values, subsetting the data by `complete.cases()`. 
+2. Remove rows containing any `NA` values, sub-setting the data by `complete.cases()`. 
 
 ## Normalize features
 
@@ -30,7 +32,7 @@ This varies depending on the assay. A typical approach would be to take the medi
 
 ## Transform features 
 
-We use a robust z-score to scale and center the values per feature.
+We use a robust z-score to scale and centre the values per feature.
 
 ## Correct for systematic effects
 

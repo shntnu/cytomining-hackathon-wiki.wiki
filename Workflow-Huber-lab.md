@@ -22,7 +22,7 @@ Example EBImage cell and nuclei segmentation.
 ## Image quality control
 _Flag/remove images that are affected by technical artifacts or segmentation errors._
 
-Usually systematically bad imaging runs are caught by the experimenter and this information goes into the screen log file. Diagnostic plots and reports visualizing cell features at each level of analysis (image, well, batch) are made, and outlier detection can be rapidly made by assessing these plots. We automated that if/when needed. We organise the image data using the Bioconductor package [imageHTS](http://bioconductor.org/packages/imageHTS/), which also allows for cell label training and prediction to distinguish cells of interest from phenotypically uninteresting cells or problematic cells (e.g. over-exposed).  Cell Profiler is also very popular at EMBL.
+Usually systematically bad imaging runs are caught by the experimenter and this information goes into the screen log file. Diagnostic plots and reports visualizing cell features at each level of analysis (image, well, batch) are made, and outlier detection can be rapidly made by assessing these plots. We automate that if/when needed. We organise the image data using the Bioconductor package [imageHTS](http://bioconductor.org/packages/imageHTS/), which also allows for cell label training and prediction to distinguish cells of interest from phenotypically uninteresting cells or problematic cells (e.g. over-exposed). Cell Profiler is also very popular at EMBL.
 
 ## Data cleaning
 _Filter out or impute missing values in the data matrix._
@@ -58,7 +58,7 @@ Feature correlation across technical replicates is used to remove features that 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-There is no single approach that we take. It depends on the experiment and what kind of signal the experiment is looking for. For most purposes, summarizing by the median is usually a sensible choice.
+There is no single approach that we take. It depends on the experiment and what kind of signal the experiment is looking for. For most purposes, summarizing by the median is a sensible choice.
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
@@ -81,3 +81,4 @@ The type of downstream analysis is highly dependent on the biological question a
 * Wolfgang Huber, Anja von Heydebreck, Holger Sueltmann, Annemarie Poustka, and Martin Vingron, "Parameter estimation for the calibration and variance stabilization of microarray data", Statistical Applications in Genetics and Molecular Biology, 2(1), 2003.
 * Bernd Fischer, Thomas Sandmann, Thomas Horn, Maximilian Billmann, Varun Chaudhary, Wolfgang Huber, and Michael Boutros, "A map of directional genetic interactions in a metazoan cell", eLife, 4, 2015.
 * Christina Laufer, Bernd Fischer, Maximilian Billmann, Wolfgang Huber, and Michael Boutros, "Mapping genetic interactions in human cancer cells with RNAi and multiparametric phenotyping", Nature Methods, 10(5), 2013.
+* Marco Breinig, Felix A. Klein, Wolfgang Huber, and Michael Boutros, "A chemical-genetic interaction map of small molecules using high-throughput imaging in cancer cells", Molecular Systems Biology, 11(12), 2015.

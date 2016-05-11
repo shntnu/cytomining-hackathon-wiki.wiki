@@ -37,7 +37,7 @@ Based on our earlier experiments with non imaging-based assays we leave the firs
 
 ## Downstream analysis / visualization
 * We have visualization tools to help biologists to go through the results and check hit drugs.
-* We use clustering to find groups of drugs that produce similar effect on cells.
+* We use hierarchical clustering to find groups of drugs that produce similar effect on cells.
 
 ---
 

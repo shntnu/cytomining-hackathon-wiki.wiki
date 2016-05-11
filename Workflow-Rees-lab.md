@@ -37,16 +37,6 @@ For the prediction of the DNA content we use LSboosting as implemented in Matlab
 
 Additionally, we analyzed which features have the most significant contributions for the prediction. We find that leaving one feature out has only a minor effect on the results of the supervised machine learning algorithms we used, likely because many features are highly correlated to others. The most important features are intensity, area and shape and radial distribution of the brightfield images.
 
-![image example](attachments/Rees_pca_no_area_control_vs_eotaxin_DF+auto.png)
-
-
-
-
-
-
-
-
-
 ## Image analysis and feature extraction
 _Use image analysis software to extract features from images. This results in a data matrix where the rows correspond to cells in the experiment and the columns are the extracted image features._
 

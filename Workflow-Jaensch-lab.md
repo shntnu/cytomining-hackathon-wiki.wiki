@@ -43,25 +43,20 @@ _Transform features as appropriate, e.g. log transform._
 
 We compute the log-transform of each intensity feature (on single-cell level) as additional features.
 
-## Correct for systematic effects
-_Systematic noise such as plate effects need to handled._
-
-(How we do it)
-
 ## Select features / reduce dimensionality
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
-(How we do it)
+We use a modified version of mRMR [1] feature selection, using treatment-ID as classes. To decide on the number of required features, we compute AUC values for "replicates vs. non-replicates" using Pearson correlation as similarity measure. The smallest number of features that results in an AUC value within 1 standard error of the maximum AUC achieved is chosen as the 'optimal' number of features.
 
-## Create per-well profiles 
+## Create per-well profile 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-(How we do it)
+Mean and median of each feature (already computed, in case of the Acapella script). Then creating a per treatment profile by taking the median (and mad) over replicate wells. 
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
-(How we do it)
+Pearson correlation between profiles seems to be the best choice based on how well replicates are separated from non-replicates. Spearman correlation  and cosine distance give very similar results to Pearson correlation, whereas Euclidean and Mahalanobis distance perform inferior.
 
 ## Downstream analysis / visualization
 _Analysis/visualization performed after creating profiles. E.g. clustering, classification, visualization using 2D embeddings, etc._ 
@@ -69,6 +64,6 @@ _Analysis/visualization performed after creating profiles. E.g. clustering, clas
 ---
 
 ## References
-* Ref 1
+* [1] Ding,C. and Peng,H. Minimum redundancy feature selection from microarray gene expression data. J. Bioinform. Comput. Biol., 2005
 * Ref 2
 * ...

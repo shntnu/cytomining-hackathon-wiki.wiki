@@ -7,7 +7,7 @@ Research in cBITE is dedicated to understanding and applying basic cell biologic
 **Biological problems:** Topographical cues, have been repeatedly shown to dramatically influence cell behavior and phenotype. We perform high throughput screening to evaluate cellular response, cell morphology and the expression of phenotypic markers in response to topography. We systematically characterize the diversity of cell phenotypes, specifically, cell shape phenotypes that can be induced by topography.
 
 ![](https://github.com/aliaksey/cytomining-hackathon-wiki/blob/master/fig1.PNG)
-
+Actin and Nuclei staining of stromal cells on TopoChip
  
 ## Image analysis and feature extraction
 We use Matlab for images correction. For cell segmentation and features extraction we  employ CellProfiler.

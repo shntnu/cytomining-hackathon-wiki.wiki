@@ -1,4 +1,4 @@
-/Users/mohammad/CroppedFlyImage0002.tiff
+
 Here is an [[example|Workflow-Carpenter-lab]] of the morphological profiling data analysis workflow followed by the Carpenter lab. 
 
 **Please write down the workflow that you use in your own group**:

@@ -38,11 +38,13 @@ Experimental design is first discussed before imaging to assess if the plate lay
 ## Transform features 
 _Transform features as appropriate, e.g. log transform._
 
-Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. 5% quantile of the feature distribution, or more systematically using packages such as [vsn](http://bioconductor.org/packages/vsn/).
+Usually a logarithmic transformation is preferred to give feature distributions a more symmetric shape, and make the data more suitable for downstream model fitting. Issues can arise when the image feature data approach zero or have negative values, since the logarithm has a singularity at zero. Instead, a generalized logarithmic transformation (glog) is often used. This behaves as the natural logarithm for high feature values, but has a shrinkage parameter ('c' below) to control noise for low feature values. The value of the shrinkage parameter can be chosen empirically e.g. set to a quantile of the feature distribution, or more systematically using packages such as [vsn](http://bioconductor.org/packages/vsn/).
+
+    glog <- function(x, c) log(0.5 * (x + sqrt(x^2 + c^2)))
 
 <img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/glogExample.png" width="600">
 
-Left, an asymmetric feature distribution with some negative values. Right, the same distribution transformed by a glog.
+Left, an asymmetric feature distribution with some negative values. Right, the same distribution transformed by a glog, with 'c' set to the 5% quantile of the feature distribution.
 
 ## Correct for systematic effects
 _Systematic noise such as plate effects need to handled._

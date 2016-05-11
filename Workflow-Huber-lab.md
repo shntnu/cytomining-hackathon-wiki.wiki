@@ -60,7 +60,7 @@ Feature correlation across technical replicates is used to remove features that 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 
-There is no single approach that we take. It depends on the experiment and what kind of signal the experiment is looking for. For most purposes, summarizing by the median is a sensible choice.
+We generally summarize by the mean or the median to create the profiles. Other summarization functions e.g. quantiles, MAD, are also potentially useful.
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._

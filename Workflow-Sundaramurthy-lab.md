@@ -43,14 +43,17 @@ MotionTracking, that is built on Pluk platform (http://pluk.mpi-cbg.de/projects/
 
 ## Data cleaning
 
-* Experiments conducted at different times can have novel nomenclature used (like dapi, DAPI, Dapi; identify these differences and replace with consistent nomenclature)
-* Different image analysis software will result in their own nomenclature of the feature names, like in MotionTracking the feature names have special symbols like $! . = ( ), etc$ which are not handled well by R. So those column names are renamed to get rid of special symbols
-* Sometimes additional metadata features have to be added to the data files like the infection status in the infection study that is added based on the bacterial count. Also if binning analysis has to be done, the new Metadata_Bin column is created at this stage
-* There are lot of NAs in the data. We need to get rid of them
-		 Get rid of those columns which contain just NA
-		 Get rid of those rows with more than some percentage of NAs, lets say ~ 50%. This is uncommon.
-		 There are some NAs that are converted to 0 (like bacterial features in non-infected cells)
-* Features with 0 standard deviation are removed
+**Metadata/Nomenclature**
+- Experiments conducted at different times can have novel nomenclature used (like dapi, DAPI, Dapi; identify these differences and replace with consistent nomenclature)
+- Different image analysis software will result in their own nomenclature of the feature names, like in MotionTracking the feature names have special symbols like $! . = ( ), etc$ which are not handled well by R. So those column names are renamed to get rid of special symbols
+- Sometimes additional metadata features have to be added to the data files like the infection status in the infection study that is added based on the bacterial count. Also if binning analysis has to be done, the new Metadata_Bin column is created at this stage
+
+**Features**
+- There are lot of NAs in the data. We need to get rid of them
+ - Get rid of those columns which contain just NA
+ - Get rid of those rows with more than some percentage of NAs, lets say ~ 50%. This is uncommon.
+ - There are some NAs that are converted to 0 (like bacterial features in non-infected cells)
+- Features with 0 standard deviation are removed
 
 
 

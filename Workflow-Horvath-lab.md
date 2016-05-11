@@ -25,17 +25,12 @@ _Normalize cell features with respect to a reference distribution (e.g. by z-sco
 ## Correct for systematic effects
 Based on our earlier experiments with non imaging-based assays we leave the first (1.) and the last (24.) column empty in our current 384 well plate set design.
 
-(How we do it)
-
 ## Select features / reduce dimensionality
-_Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
-
-- In case of smaller experiments we do not apply feature reduction (~200-500 features). For bigger dataset we use PCA or weka's InfoGain package.
+* In case of smaller experiments we do not apply feature reduction (~200-500 features). For bigger dataset we use PCA or weka's InfoGain package.
 
 ## Create per-well profiles 
-_Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
-
-(How we do it)
+* We study mean + std or median values of all cells in a well.
+* After phenotypic classification using ACC we do the same for all cells in each phenotype.
 
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._

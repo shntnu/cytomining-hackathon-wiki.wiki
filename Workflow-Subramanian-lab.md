@@ -15,7 +15,7 @@ CMap uses the L1000 assay to measure a reduced representation of the transcripto
 
 * Level 2 - (GEX) Gene expression values per 978 genes after de-convolution from Luminex beads
 
-* Level 3 - (QNORM + INF) Gene expression profiles of both directly measured landmark transcripts plus imputed genes. Normalized using invariant set scaling followed by quantile normalization
+* Level 3 - (NORM + INF) Gene expression profiles of both directly measured landmark transcripts plus imputed genes. Normalized using invariant set scaling followed by quantile normalization. Inference model applied to estimate expression values for all non-measured genes.
 
 * Level 4 - (SIG) Differential expression computed by robust z-scores for each profile relative to population control
 

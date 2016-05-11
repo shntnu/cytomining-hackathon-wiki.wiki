@@ -16,6 +16,8 @@ _Flag/remove images that are affected by technical artifacts or segmentation err
 
 ## Phenotypic classification
 
+- We use Advanced Cell Classifier (http://www.cellclassifier.org) for annotation of a training set of cells and then to classify all segmented cells of the experiment.
+
 ## Normalize features
 _Normalize cell features with respect to a reference distribution (e.g. by z-scoring against all DMSO cells on the plate)._
 
@@ -34,7 +36,7 @@ _Systematic noise such as plate effects need to handled._
 ## Select features / reduce dimensionality
 _Select features that are most informative, based on some appropriate criterion, or, perform dimensionality reduction_
 
-(How we do it)
+- In case of smaller experiments we do not apply feature reduction (~200-500 features). For bigger dataset we use PCA or weka's InfoGain package.
 
 ## Create per-well profiles 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._

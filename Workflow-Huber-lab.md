@@ -65,7 +65,7 @@ We generally summarize by the mean or the median to create the profiles. Other s
 ## Measure similarity between profiles
 _An appropriate similarity metric is crucial to the downstream analysis. Pearson correlation and Euclidean distance are the most common metrics used._
 
-Correlation is used to measure profile similarity. For genetic interaction screens, profiles can additionally be used to assess the direction of interactions. Fisher et al. first calculate the "phi" vector that capturing the difference between the observed phenotype and the expected phenotype (sum of the profile vectors from the individual knockdowns) in the N-dimensional phenotypic space. If the phi vector is parallel or anti-parallel to one of the individual knockdown vectors, this can indicate an aggravating or alleviating interaction.
+Correlation is used to measure profile similarity. For genetic interaction screens, profiles can additionally be used to assess the direction of interactions. Fisher et al. first calculate the "pi" vector that capturing the difference between the observed phenotype and the expected phenotype (sum of the profile vectors from the individual knockdowns) in the N-dimensional phenotypic space. If the pi vector is parallel or anti-parallel to one of the individual knockdown vectors, this can indicate an aggravating or alleviating interaction.
 
 <img src="https://raw.githubusercontent.com/wiki/shntnu/cytomining-hackathon-wiki/attachments/Huber-lab/interactionExample.png" width="400">
 

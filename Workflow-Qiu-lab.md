@@ -38,6 +38,10 @@ This dataset has a total of 103 compounds/perturbations to be classified into 13
 <img src="https://cloud.githubusercontent.com/assets/18299367/15136353/d21ec764-164e-11e6-8716-b32a49f8f4d7.png" width="700">
 
 
+## Software implementation of SPADE
+We have an Matlab implementation of SPADE with GUI, available at [http://pengqiu.gatech.edu/software/SPADE/index.html](http://pengqiu.gatech.edu/software/SPADE/index.html).
+
+
 ---
 
 ## References

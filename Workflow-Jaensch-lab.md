@@ -48,6 +48,12 @@ _Select features that are most informative, based on some appropriate criterion,
 
 We use a modified version of mRMR [1] feature selection, using treatment-ID as classes. To decide on the number of required features, we compute AUC values for "replicates vs. non-replicates" using Pearson correlation as similarity measure. The smallest number of features that results in an AUC value within 1 standard error of the maximum AUC achieved is chosen as the 'optimal' number of features.
 
+## In/active calling
+Classify each replicate (i.e., well) as active or inactive using a threshold on the Euclidean distance to the mean DMSO profile. Threshold is the 95th percentile of null distribution “DMSO replicate to DMSO center”-distance.
+
+Count for each treatment the percentage of active replicates. Treatments with ≥ 50% active replicates are considered active.
+
+
 ## Create per-well profile 
 _Aggregate single-cell data from each well to create a per-well morphological profile. This is typically done by computing the median across all cells in the well, per feature. Other approaches include methods to first identify sub-populations, then construct a profile by counting the number of cells in each sub-population._
 

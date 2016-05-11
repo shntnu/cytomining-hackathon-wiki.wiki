@@ -4,7 +4,7 @@ In our group, we are interested in developing computational methods for analysis
 
 
 ## Image analysis and feature extraction
-We do not have experience in dealing with images. We have been relying on our collaborators to perform image segmentation and feature extraction. We have looked at cell*feature data matrices derived by CellProfiler and ImageStream software. 
+We do not have experience in dealing with images. We have been relying on our collaborators to perform image segmentation and feature extraction. We look at cell*feature data matrices derived by CellProfiler and ImageStream software. 
 
 
 ## Select features / reduce dimensionality

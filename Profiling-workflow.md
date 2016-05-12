@@ -1,1 +1,1 @@
-Use this dataset http://www.broadinstitute.org/bbbc/BBBC021/
+Use this dataset http://www.broadinstitute.org/bbbc/BBBC021/. The webpage describes the data and associated metadata

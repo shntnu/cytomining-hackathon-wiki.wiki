@@ -6,7 +6,7 @@
 
 [[Workflow|Data-analysis-workflow-for-morphological-profiling]]
 
-[[Implementing the workflow]]
+[[Implementing profiling workflow]]
 
 ### Groups
 - [[Bakal (Inst. Cancer Research London)|Workflow-Bakal-lab]]

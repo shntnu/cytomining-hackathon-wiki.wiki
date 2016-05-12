@@ -3,8 +3,6 @@
 - The features at the single cell level are available either as
  - tab-separated files: http://www.broadinstitute.org/pubs/ljosa_jbiomolscreen_2013/ (Supplemental Data S2). More instructions to work with this data are at https://gist.github.com/shntnu/63d1b1a80964c7301044, or 
  - sqlite database: http://www.broadinstitute.org/~shsingh/BBBC021.sqlite
-
-
 - Create this view to get metadata for each image
 
 ```sh
@@ -35,3 +33,7 @@ AS
            ON image.`TableNumber` = object.`TableNumber` and 
            image.`ImageNumber` = object.`ImageNumber` 
 ```
+
+
+- The features at the per well and per treatment level are available here:
+ - Download http://www.broadinstitute.org/pubs/singh_jmicroscopy_2014/reproduce.zip. Go to the directory `analysis_multivariate/AZ_Median500M/outputs`. The file `mean.well.profiles.txt` is per-well, and `mean.treatment.profiles.txt` is per treatment

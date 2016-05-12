@@ -1,5 +1,5 @@
-- We will this dataset http://www.broadinstitute.org/bbbc/BBBC021/. 
-- The webpage describes the data and associated metadata
+- We will use this dataset to work on the data analysis pipeline http://www.broadinstitute.org/bbbc/BBBC021/.  The webpage describes the data and associated metadata. 
 - The images are available for download at http://www.broadinstitute.org/bbbc/BBBC021/. 
 - The features at the single cell level are available at http://www.broadinstitute.org/pubs/ljosa_jbiomolscreen_2013/
 - More instructions to work with this data are at https://gist.github.com/shntnu/63d1b1a80964c7301044
+

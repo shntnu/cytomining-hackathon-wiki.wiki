@@ -4,3 +4,40 @@
  - tab-separated files: http://www.broadinstitute.org/pubs/ljosa_jbiomolscreen_2013/ (Supplemental Data S2). More instructions to work with this data are at https://gist.github.com/shntnu/63d1b1a80964c7301044, or 
  - sqlite database: http://www.broadinstitute.org/~shsingh/BBBC021.sqlite
 
+
+- Create this view to get metadata for each image
+
+```sh
+CREATE view supplement_Image_withmoa 
+AS 
+  SELECT TableNumber, 
+         ImageNumber, 
+         Image_Metadata_Plate_DAPI, 
+         Image_Metadata_Well_DAPI, 
+         Image_Metadata_Compound, 
+         Image_Metadata_Concentration, 
+         moa AS Image_Metadata_MOA 
+  FROM   supplement_Image AS image 
+         JOIN `supplement_GroundTruth` AS ground 
+           ON image.`Image_Metadata_Compound` = ground.`compound` and 
+           image.`Image_Metadata_Concentration` = ground.`concentration`
+```
+
+- Create this view to data at the per-cell level along with metadata
+
+
+```sh
+CREATE view supplement_Object_withmoa 
+AS 
+  SELECT TableNumber, 
+         ImageNumber, 
+         Image_Metadata_Plate_DAPI, 
+         Image_Metadata_Well_DAPI, 
+         Image_Metadata_Compound, 
+         Image_Metadata_Concentration, 
+         moa AS Image_Metadata_MOA 
+  FROM   supplement_Object AS object 
+         JOIN `supplement_Image_withmoa` AS image 
+           ON image.`TableNumber` = object.`TableNumber` and 
+           image.`ImageNumber` = object.`ImageNumber` 
+```

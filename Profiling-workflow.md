@@ -1,1 +1,4 @@
-Use this dataset http://www.broadinstitute.org/bbbc/BBBC021/. The webpage describes the data and associated metadata
+- We will this dataset http://www.broadinstitute.org/bbbc/BBBC021/. 
+- The webpage describes the data and associated metadata
+- The images are available for download at http://www.broadinstitute.org/bbbc/BBBC021/. 
+- The features at the single cell level are available at http://www.broadinstitute.org/pubs/ljosa_jbiomolscreen_2013/

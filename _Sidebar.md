@@ -6,6 +6,8 @@
 
 [[Workflow|Data-analysis-workflow-for-morphological-profiling]]
 
+[[Implementing-the-workflow]]
+
 ### Groups
 - [[Bakal (Inst. Cancer Research London)|Workflow-Bakal-lab]]
 - [[Borgeson (Recursion)|Workflow-Borgeson-lab]]

@@ -4,11 +4,11 @@ We will use this wiki primarily to map out the [steps](https://github.com/shntnu
 
 Cytomining Hackathon Participants (spring 2016):
 
-*Aliaksei Vasilevich (de Boer)
-*Allen Goodman (Carpenter)
-*Anne Carpenter (Carpenter)
-*Blake Borgeson (Borgeson)
-*Csaba Molnar (Horvath)
+* Aliaksei Vasilevich (de Boer)
+* Allen Goodman (Carpenter)
+* Anne Carpenter (Carpenter)
+* Blake Borgeson (Borgeson)
+* Csaba Molnar (Horvath)
 *Florian Heigwer (Boutros)
 *Harman Bansal (Sundaramurthy)
 *Ian Smith (Subramanian)

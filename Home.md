@@ -1,4 +1,4 @@
-# Event theme/summary
+# Cytomining Hackathon 2016 - Event theme/summary
 For this first-ever cytomining hackathon, 28 attendees (from 11 countries across 4 continents) gathered at the Broad Institute of Harvard and MIT in Cambridge, MA, May 10-12, 2016. The hackathon’s purpose was to bring together one representative from each of the major laboratories working in morphological profiling - in the end, all but 2 targeted laboratories participated. 
 
 In morphological profiling, large amounts of quantitative morphological data are extracted from microscopy images of cells to generate a profile; the goal is to identify biologically relevant similarities and differences among samples based on these profiles. Profiles of cell populations treated with different experimental perturbations can be compared to predict a small molecule’s mechanism of action, identify new compounds or materials with desired phenotypic effects, connect unannotated genes to known pathways, infer the functional impact of human genome sequence variants, and identify signatures of disease.

@@ -1,8 +1,8 @@
 ## Cytomining Hackathon
 
-[[Plan]]
-
 [[Home]]
+
+[[Plan]]
 
 [[Schedule]]
 

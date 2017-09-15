@@ -1,6 +1,6 @@
 ## Cytomining Hackathon
 
-[[Post-event-summary]]
+[[Plan]]
 
 [[Home]]
 

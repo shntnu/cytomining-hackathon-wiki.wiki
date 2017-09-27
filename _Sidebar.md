@@ -11,6 +11,7 @@
 [[Implementing profiling workflows]]
 
 ### Groups
+- [[IA-Lab (AstraZeneca Cambridge)|AstraZeneca-IA_Lab-Cambridge]]
 - [[Bakal (Inst. Cancer Research London)|Workflow-Bakal-lab]]
 - [[Borgeson (Recursion)|Workflow-Borgeson-lab]]
 - [[Boutros (German Cancer Research Center)|Workflow-Boutros-lab]]

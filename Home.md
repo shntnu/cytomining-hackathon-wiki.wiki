@@ -22,7 +22,7 @@ The morphological profiling community is broad and developing, and we are gratef
 1. The journal Science heard about our hackathon and wrote a news article (http://science.sciencemag.org/content/352/6288/877) covering the development of this field, on “how image-based profiling is being developed as tool for drug, toxin and gene expression function discovery.”
 1. Source code was contributed by participant groups for various stages of profiling analysis.
 1. The group developed plans for contributing code to existing open source projects. 
-1. Plans for future meetings were made, starting with summer 2017 (the next meet was in London http://cytohack.com/)
+1. Plans for future meetings were made, starting with summer 2017 (the next meet was in London)
 
 # Feedback
 Members of the community found it enormously helpful to learn, at the hackathon, how others handle particular challenges in the workflow. Organizing the group around the manuscript outline and pseudocode for the typical workflow was very helpful in clarifying different approaches that can be taken at each step.
